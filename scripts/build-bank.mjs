@@ -8,6 +8,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const SEED = 20250622;
 const PER_TIER = 50;
+const MAX_DECLARED_COST = 20_000_000;
 const REGISTER_URL = (id) =>
   `https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=${id}`;
 
@@ -318,6 +319,8 @@ function isEligible(r) {
   if (expansion.length < 12) return null;
   const tier = tierOf(r.cost);
   if (!tier) return null;
+  const upper = r.cost.kind === 'absolute' ? r.cost.value : (r.cost.max ?? r.cost.min ?? 0);
+  if (upper > MAX_DECLARED_COST) return null;
   return { acronym: acro, expansion, tier };
 }
 
@@ -446,6 +449,12 @@ function main() {
       2: 'declared costs ≥ €100,000 and < €1,000,000',
       3: 'declared costs < €100,000',
     },
+    eligibilityRules: [
+      'registered acronym with a distinct expansion (2–7 acronym letters)',
+      'declared costs present and ≤ €20,000,000',
+    ],
+    costCapNote:
+      'Declared figures above €20,000,000 are implausible as interest-representation costs. Non-commercial registrants (universities, public broadcasters, research institutes, NGOs) declare their whole annual organisation budget in the financial section, so outliers such as a public broadcaster\u2019s €877,000,000 are excluded from the question bank.',
     disclaimer: 'All figures are self-declared by registrants and have not been independently verified. Organisations declare costs in bands below €100,000 or as exact/approximate amounts above.',
     questions: questions.map((q) => ({
       id: q.id,

@@ -41,6 +41,13 @@ which is exactly the sort of thing this game exists to surface. All figures are 
 by registrants**; only larger registrants declare exact amounts, below that the register uses
 bands. Nothing here is audited.
 
+**Cost guardrail:** since 2021, non-commercial registrants (universities, public broadcasters,
+research institutes, NGOs) declare their **whole annual organisation budget** rather than lobby
+costs, which produces register entries like a public broadcaster at €877,000,000. The pipeline
+therefore excludes organisations declaring more than **€20,000,000** — implausible as
+interest-representation costs — from the question bank (see `data/provenance.json`,
+`costCapNote`).
+
 ## Data pipeline
 
 The question bank is built offline from a **dated snapshot** of the register (open data XML
