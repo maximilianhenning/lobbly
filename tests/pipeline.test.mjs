@@ -30,6 +30,21 @@ function hasRaw() {
   }
 }
 
+test('every distractor expands to the same initials as the acronym', () => {
+  const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/question-bank.json'), 'utf8'));
+  const CONN = new Set(['of', 'and', 'for', 'the', 'de', 'des', 'du', 'la', 'le', 'les']);
+  const initials = (s) =>
+    s.replace(/[^A-Za-z ]/g, ' ').split(/\s+/).filter(Boolean)
+      .filter((w) => !CONN.has(w.toLowerCase()))
+      .map((w) => w[0].toUpperCase()).join('');
+  for (const q of bank.questions) {
+    const letters = q.acronym.replace(/[^A-Za-z]/g, '').toUpperCase();
+    for (const d of q.distractors) {
+      assert.equal(initials(d), letters, `distractor "${d}" does not match acronym ${q.acronym}`);
+    }
+  }
+});
+
 test('no distractor is a real registered organisation name or acronym expansion', () => {
   const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/question-bank.json'), 'utf8'));
   const real = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/real-names.json'), 'utf8'));

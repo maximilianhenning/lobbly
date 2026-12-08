@@ -151,8 +151,88 @@ function sectorCandidates(record, rng) {
 }
 function cap(s) { return s[0].toUpperCase() + s.slice(1); }
 
+const LETTER_WORDS = {
+  A: ['Association', 'Alliance', 'Academy', 'Agriculture', 'Automotive', 'Aerospace', 'Aquaculture', 'Accounting', 'Arbitration', 'Aviation'],
+  B: ['Board', 'Bureau', 'Biogas', 'Beverages', 'Banking', 'Boating', 'Brewers', 'Biotechnology', 'Brick'],
+  C: ['Confederation', 'Council', 'Committee', 'Coalition', 'Chemistry', 'Cement', 'Ceramics', 'Cosmetics', 'Communications', 'Consumers', 'Construction', 'Cooperatives', 'Catering'],
+  D: ['Doctors', 'Dentists', 'Defence', 'Dairy', 'Distribution', 'Dredging', 'Diagnostics', 'Dispensatories'],
+  E: ['European', 'Environment', 'Energy', 'Education', 'Employment', 'Engineers', 'Exporters', 'Economics'],
+  F: ['Federation', 'Forum', 'Foundation', 'Fisheries', 'Forestry', 'Fertilisers', 'Foundries', 'Footwear', 'Film', 'Furniture'],
+  G: ['Group', 'Gas', 'Glass', 'Grain', 'Geologists', 'Galleries', 'Greenhouses'],
+  H: ['Health', 'Hotels', 'Hydrogen', 'Hardware', 'Hauliers', 'Hydrology'],
+  I: ['Institute', 'Initiative', 'Industry', 'Insurance', 'Investors', 'Importers', 'Iron'],
+  J: ['Jewellers', 'Journalists', 'Jurists'],
+  K: ['Knowledge', 'Keels', 'Kilns'],
+  L: ['League', 'Logistics', 'Leather', 'Labour', 'Livestock', 'Lawyers', 'Lighting'],
+  M: ['Manufacturers', 'Machinery', 'Maritime', 'Mining', 'Media', 'Museums', 'Meat'],
+  N: ['Network', 'Nutrition', 'Nurses', 'Nuclear', 'Notaries'],
+  O: ['Organisation', 'Observatory', 'Operators', 'Offshore', 'Opticians'],
+  P: ['Platform', 'Producers', 'Paints', 'Paper', 'Plastics', 'Ports', 'Packaging', 'Poultry', 'Publishers', 'Pharmacists'],
+  Q: ['Quarries'],
+  R: ['Roundtable', 'Rail', 'Research', 'Recycling', 'Retailers', 'Refiners', 'Road'],
+  S: ['Suppliers', 'Steel', 'Seed', 'Shipping', 'Sports', 'Surgical', 'Sugar', 'Sawmills', 'Scientists', 'Syndicates'],
+  T: ['Transport', 'Technology', 'Textiles', 'Tyres', 'Trade', 'Training', 'Tourism', 'Timber', 'Teachers', 'Telecommunications'],
+  U: ['Union', 'Utilities', 'Universities', 'Underwriters'],
+  V: ['Vehicle', 'Veterinary', 'Viticulture', 'Vintners'],
+  W: ['Workers', 'Wholesalers', 'Waste', 'Water', 'Wine', 'Watchmakers'],
+  X: ['Xylographers'],
+  Y: ['Youth'],
+  Z: ['Zoologists', 'Zinc'],
+};
+const ORG_FIRST = new Set(['Association', 'Federation', 'Confederation', 'European', 'Council', 'Committee', 'Organisation', 'Alliance', 'Forum', 'Network', 'Institute', 'Platform', 'Roundtable', 'Group', 'League', 'Board', 'Bureau', 'Union']);
+const JOINERS = ['', ' of ', ' for ', ' and '];
+
+function acronymLetters(acronym) {
+  return acronym.replace(/[^A-Za-z]/g, '').toUpperCase().split('');
+}
+
+function letterMatchedFake(acronym, rng) {
+  const letters = acronymLetters(acronym);
+  if (letters.length < 2 || letters.length > 7) return null;
+  for (const l of letters) if (!LETTER_WORDS[l] || !LETTER_WORDS[l].length) return null;
+  const short = letters.length === 2;
+  for (let tries = 0; tries < 60; tries++) {
+    const words = [];
+    for (let i = 0; i < letters.length; i++) {
+      let pool = LETTER_WORDS[letters[i]];
+      if (i === 0 && !short) {
+        const orgPool = pool.filter((w) => ORG_FIRST.has(w));
+        if (orgPool.length) pool = orgPool;
+      }
+      if (i === letters.length - 1 && !short) {
+        const suffixPool = pool.filter((w) => ORG_FIRST.has(w));
+        if (suffixPool.length) pool = suffixPool;
+        const noEurope = pool.filter((w) => w !== 'European');
+        if (noEurope.length) pool = noEurope;
+      }
+      const fresh = pool.filter((w) => !words.includes(w));
+      const use = fresh.length ? fresh : pool;
+      words.push(use[Math.floor(rng() * use.length)]);
+    }
+    if (short) {
+      const joiner = rng() < 0.6 ? ' and ' : ' for ';
+      return `${words[0]}${joiner}${words[1]}`;
+    }
+    const tail = words[words.length - 1];
+    const tailSpecial = tail === words[0] || tail === 'European';
+    const core = tailSpecial ? words.slice(0, words.length - 1) : words;
+    let joinerAt = 0;
+    if (core.length > 3) joinerAt = 2 + Math.floor(rng() * (core.length - 3));
+    const joiner = (r => (r < 0.6 ? 'and' : r < 0.8 ? 'of' : 'for'))(rng());
+    let name = core[0];
+    for (let i = 1; i < core.length; i++) {
+      name += ' ' + (i === joinerAt ? joiner + ' ' + core[i] : core[i]);
+    }
+    if (tailSpecial) name += ' for ' + (tail === 'European' ? 'Europe' : tail);
+    return name.replace(/\s+/g, ' ').trim();
+  }
+  return null;
+}
+
 function makeDistractor(record, realIndex, usedNames, attempt) {
   const rng = rngFor(record.registerId, 'distractor', attempt);
+  let fake = letterMatchedFake(record.acronym, rng);
+  if (fake) return checkFake(fake, record, realIndex, usedNames);
   const useFr = rng() < 0.25;
   const suffix = ORG_SUFFIXES[Math.floor(rng() * ORG_SUFFIXES.length)];
   let sector;
@@ -167,15 +247,24 @@ function makeDistractor(record, realIndex, usedNames, attempt) {
     const enTpls = TEMPLATES.filter((t) => !/Conseil|Comité|Confédération/.test(t.toString()));
     tpl = enTpls[Math.floor(rng() * enTpls.length)];
   }
-  let fake = tpl(sector, suffix, rng);
+  fake = tpl(sector, suffix, rng);
   fake = fake.replace(/\s+/g, ' ').replace(/ $/, '');
+  return checkFake(fake, record, realIndex, usedNames);
+}
+
+function contentDiff(a, b) {
+  const A = contentWords(a);
+  const B = contentWords(b);
+  let diff = 0;
+  for (const w of A) if (!B.has(w)) diff++;
+  for (const w of B) if (!A.has(w)) diff++;
+  return diff;
+}
+
+function checkFake(fake, record, realIndex, usedNames) {
   const problems = [];
   if (similarToReal(fake, realIndex)) problems.push('collides with real registered name');
-  const correctWords = contentWords(record.name);
-  const fakeWords = contentWords(fake);
-  let shared = 0;
-  for (const w of fakeWords) if (correctWords.has(w)) shared++;
-  if (fakeWords.size - shared < 2) problems.push('differs from correct answer by fewer than two content words');
+  if (contentDiff(fake, record.name) < 2) problems.push('differs from correct answer by fewer than two content words');
   if (usedNames.some((u) => normName(u) === normName(fake))) problems.push('duplicate distractor');
   return { fake, problems };
 }
@@ -216,6 +305,8 @@ function isEligible(r) {
   const acro = r.acronym && r.acronym.trim();
   if (!acro || acro.length < 2 || acro.length > 14) return null;
   if (!/[A-Za-z].*[A-Za-z]/.test(acro)) return null;
+  const letters = acro.replace(/[^A-Za-z]/g, '');
+  if (letters.length < 2 || letters.length > 7) return null;
   const expansion = r.name;
   const nA = normName(acro);
   const nE = normName(expansion);

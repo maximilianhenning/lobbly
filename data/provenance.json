@@ -6,11 +6,11 @@
   "snapshotDate": "2025-06-22",
   "declaredRecordCount": 15018,
   "parsedRecordCount": 15018,
-  "eligibleRecordCount": 7593,
+  "eligibleRecordCount": 6847,
   "tierCounts": {
-    "1": 1024,
-    "2": 2317,
-    "3": 4252
+    "1": 947,
+    "2": 2085,
+    "3": 3815
   },
   "seed": 20250622,
   "tierRules": {
@@ -41,17 +41,6 @@
       "budgetBand": "€1,400,000",
       "country": "BELGIUM",
       "category": "Non-governmental organisations, platforms and networks and similar"
-    },
-    {
-      "id": "q-6504541970-40",
-      "acronym": "VOLKSWAGEN AG",
-      "correctName": "Volkswagen Aktiengesellschaft",
-      "registerId": "6504541970-40",
-      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=6504541970-40",
-      "snapshotDate": "2025-06-22",
-      "budgetBand": "€1,000,000 – €2,999,999",
-      "country": "GERMANY",
-      "category": "Companies & groups"
     },
     {
       "id": "q-0285583802-96",
@@ -263,28 +252,6 @@
       "category": "Other organisations, public or mixed entities"
     },
     {
-      "id": "q-582925396478-30",
-      "acronym": "DIW Berlin",
-      "correctName": "Deutsches Institut für Wirtschaftsforschung",
-      "registerId": "582925396478-30",
-      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=582925396478-30",
-      "snapshotDate": "2025-06-22",
-      "budgetBand": "€8,866,264",
-      "country": "GERMANY",
-      "category": "Think tanks and research institutions"
-    },
-    {
-      "id": "q-449942813570-96",
-      "acronym": "DBAE - OAEX",
-      "correctName": "Abogacía Española, Delegación en Bruselas",
-      "registerId": "449942813570-96",
-      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=449942813570-96",
-      "snapshotDate": "2025-06-22",
-      "budgetBand": "€1,628,277",
-      "country": "BELGIUM",
-      "category": "Other organisations, public or mixed entities"
-    },
-    {
       "id": "q-168989714324-36",
       "acronym": "WECF",
       "correctName": "Women Engage for a Common Future",
@@ -305,17 +272,6 @@
       "budgetBand": "€67,114,693",
       "country": "SPAIN",
       "category": "Non-governmental organisations, platforms and networks and similar"
-    },
-    {
-      "id": "q-462849021886-85",
-      "acronym": "EIT InnoEnergy",
-      "correctName": "KIC InnoEnergy SE",
-      "registerId": "462849021886-85",
-      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=462849021886-85",
-      "snapshotDate": "2025-06-22",
-      "budgetBand": "€22,000,000",
-      "country": "NETHERLANDS",
-      "category": "Companies & groups"
     },
     {
       "id": "q-048699535930-91",
@@ -560,6 +516,50 @@
       "category": "Academic institutions"
     },
     {
+      "id": "q-480090715925-32",
+      "acronym": "COST",
+      "correctName": "European Cooperation in Science and Technology",
+      "registerId": "480090715925-32",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=480090715925-32",
+      "snapshotDate": "2025-06-22",
+      "budgetBand": "€50,299,850",
+      "country": "BELGIUM",
+      "category": "Think tanks and research institutions"
+    },
+    {
+      "id": "q-227557032517-09",
+      "acronym": "DWA",
+      "correctName": "Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall",
+      "registerId": "227557032517-09",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=227557032517-09",
+      "snapshotDate": "2025-06-22",
+      "budgetBand": "€18,507,000",
+      "country": "GERMANY",
+      "category": "Non-governmental organisations, platforms and networks and similar"
+    },
+    {
+      "id": "q-072701049484-27",
+      "acronym": "ICARS",
+      "correctName": "International Centre for Antimicrobial Resistance Solutions",
+      "registerId": "072701049484-27",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=072701049484-27",
+      "snapshotDate": "2025-06-22",
+      "budgetBand": "€8,068,311",
+      "country": "DENMARK",
+      "category": "Other organisations, public or mixed entities"
+    },
+    {
+      "id": "q-299813151410-65",
+      "acronym": "BIG",
+      "correctName": "Breast International Group",
+      "registerId": "299813151410-65",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=299813151410-65",
+      "snapshotDate": "2025-06-22",
+      "budgetBand": "€7,933,040",
+      "country": "BELGIUM",
+      "category": "Non-governmental organisations, platforms and networks and similar"
+    },
+    {
       "id": "q-06698681039-26",
       "acronym": "ETUC",
       "correctName": "EUROPEAN TRADE UNION CONFEDERATION",
@@ -767,17 +767,6 @@
       "budgetBand": "€100,000 – €199,999",
       "country": "JAPAN",
       "category": "Trade and business associations"
-    },
-    {
-      "id": "q-448702896963-79",
-      "acronym": "IPES-Food",
-      "correctName": "International Panel of Experts on Sustainable Food Systems",
-      "registerId": "448702896963-79",
-      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=448702896963-79",
-      "snapshotDate": "2025-06-22",
-      "budgetBand": "€370,000",
-      "country": "BELGIUM",
-      "category": "Think tanks and research institutions"
     },
     {
       "id": "q-767181923899-75",
@@ -1000,17 +989,6 @@
       "category": "Trade and business associations"
     },
     {
-      "id": "q-746299447960-20",
-      "acronym": "PKEGLIWICE",
-      "correctName": "Polski Klub Ekologiczny w Krakowie Koło Miejskie w gliwicach",
-      "registerId": "746299447960-20",
-      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=746299447960-20",
-      "snapshotDate": "2025-06-22",
-      "budgetBand": "€117,449",
-      "country": "POLAND",
-      "category": "Non-governmental organisations, platforms and networks and similar"
-    },
-    {
       "id": "q-548212735276-89",
       "acronym": "BSP",
       "correctName": "Związek Pracodawców Business & Science Poland",
@@ -1086,6 +1064,28 @@
       "budgetBand": "€947,217",
       "country": "POLAND",
       "category": "Other organisations, public or mixed entities"
+    },
+    {
+      "id": "q-212532896284-89",
+      "acronym": "IPE",
+      "correctName": "Instytut Polityki Energetycznej im. Ignacego Łukasiewicza",
+      "registerId": "212532896284-89",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=212532896284-89",
+      "snapshotDate": "2025-06-22",
+      "budgetBand": "€200,026",
+      "country": "POLAND",
+      "category": "Think tanks and research institutions"
+    },
+    {
+      "id": "q-098741148254-97",
+      "acronym": "NW",
+      "correctName": "NexWafe GmbH",
+      "registerId": "098741148254-97",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=098741148254-97",
+      "snapshotDate": "2025-06-22",
+      "budgetBand": "€365,985",
+      "country": "GERMANY",
+      "category": "Companies & groups"
     },
     {
       "id": "q-38526121292-88",
@@ -1363,17 +1363,6 @@
       "category": "Non-governmental organisations, platforms and networks and similar"
     },
     {
-      "id": "q-100831652855-52",
-      "acronym": "CDMO-France",
-      "correctName": "Contract Development and Manufacturing Organisation France",
-      "registerId": "100831652855-52",
-      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=100831652855-52",
-      "snapshotDate": "2025-06-22",
-      "budgetBand": "< €10,001",
-      "country": "FRANCE",
-      "category": "Trade unions and professional associations"
-    },
-    {
       "id": "q-550212547331-58",
       "acronym": "BiHU",
       "correctName": "Buergerinitiative fuer Habitat- und Umweltschutz",
@@ -1592,6 +1581,17 @@
       "budgetBand": "€25,000 – €49,999",
       "country": "ESTONIA",
       "category": "Companies & groups"
+    },
+    {
+      "id": "q-251127225497-22",
+      "acronym": "ADE",
+      "correctName": "The Association for Decentralised Energy",
+      "registerId": "251127225497-22",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=251127225497-22",
+      "snapshotDate": "2025-06-22",
+      "budgetBand": "< €10,001",
+      "country": "UNITED KINGDOM",
+      "category": "Trade and business associations"
     }
   ]
 }

@@ -1,7 +1,7 @@
 import './styles.css';
 import { t, fmtDate, LANGS, type Lang } from './i18n';
 import {
-  questionBank, startRun, answer, tierBreakdown, mulberry32, LIVES, DEADLINE_SECONDS,
+  questionBank, startRun, answer, tierBreakdown, LIVES, DEADLINE_SECONDS,
   type RunState, type Tier,
 } from './game';
 import { loadStats, recordRun, saveStats } from './storage';
@@ -84,7 +84,8 @@ function homeScreen(): string {
 
 function questionScreen(): string {
   if (!state) return '';
-  const rq = state.order[state.index];
+  const shownIndex = revealResult !== null ? state.index - 1 : state.index;
+  const rq = state.order[shownIndex];
   const q = rq.question;
   const tier = tierName(q.tier);
   const showReveal = revealResult !== null;
@@ -115,13 +116,10 @@ function questionScreen(): string {
 
 function revealPanel(): string {
   if (!state || !revealResult) return '';
-  const rq = state.order[state.index - 1] ?? state.order[state.index];
+  const rq = state.order[state.index - 1];
   const q = rq?.question;
   if (!q) return '';
   const { correct, gained, chosenIndex } = revealResult;
-  const teaseKeys = ['reveal.tease.1', 'reveal.tease.2', 'reveal.tease.3', 'reveal.tease.4'];
-  const rng = mulberry32(q.registerId.split('-').join('') ? Number(q.registerId.replace(/\D/g, '').slice(0, 9)) : 1);
-  const tease = teaseKeys[Math.floor(rng() * teaseKeys.length)];
   return `
   <div class="reveal" aria-live="polite">
     <p class="reveal-verdict ${correct ? 'verdict-correct' : 'verdict-wrong'}">
@@ -132,7 +130,6 @@ function revealPanel(): string {
     ${!correct ? `<p class="right-answer"><span>${t(lang, 'reveal.rightAnswer')}:</span> <strong class="org-name">${esc(q.correctName)}</strong></p>` : ''}
     ${chosenIndex !== null && !correct && chosenIndex >= 0 ? `<p class="chosen muted">${esc(rq.options[chosenIndex])}</p>` : ''}
     <p class="description">${esc(q.description ?? '')}</p>
-    <p class="tease">${t(lang, tease)}</p>
     <dl class="register-details">
       <div><dt>${t(lang, 'reveal.registerId')}</dt><dd>${esc(q.registerId)}</dd></div>
       <div><dt>${t(lang, 'card.budget')}</dt><dd>${esc(q.hints.budgetBand ?? '—')}</dd></div>

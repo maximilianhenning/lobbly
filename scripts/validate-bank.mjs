@@ -91,9 +91,10 @@ function main() {
       const fake = q.distractors[d];
       if (isRealName(fake)) push(`${where}: distractor "${fake}" collides with a real registered name`);
       const fw = contentWords(fake);
-      let shared = 0;
-      for (const w of fw) if (correctWords.has(w)) shared++;
-      if (fw.size - shared < 2) push(`${where}: distractor "${fake}" differs from correct answer by fewer than two content words`);
+      let diff = 0;
+      for (const w of fw) if (!correctWords.has(w)) diff++;
+      for (const w of correctWords) if (!fw.has(w)) diff++;
+      if (diff < 2) push(`${where}: distractor "${fake}" differs from correct answer by fewer than two content words`);
     }
   });
 

@@ -171,7 +171,6 @@ select:focus-visible, .btn:focus-visible, .option:focus-visible, a:focus-visible
 .right-answer span { color: var(--muted); }
 .chosen { margin: 0 0 0.6em; text-decoration: line-through; }
 .description { font-family: var(--serif); font-size: 1.02rem; margin: 0 0 0.4em; }
-.tease { font-style: italic; color: var(--muted); margin: 0 0 0.8em; }
 
 .register-details { display: flex; gap: 24px; flex-wrap: wrap; margin: 0 0 0.8em; padding: 0; }
 .register-details div { display: flex; flex-direction: column; }
