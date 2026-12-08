@@ -14,6 +14,8 @@ shipping.
 
 ## Play
 
+**Play now: <https://maximilianhenning.github.io/lobbly/>**
+
 - `npm install && npm run dev` — local dev server
 - `make build` — static production build into `dist/` (deployable anywhere; also served from
   this repository's GitHub Pages)
