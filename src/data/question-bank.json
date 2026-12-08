@@ -8,9 +8,9 @@
       "acronym": "T&E",
       "correctName": "Transport and Environment (European Federation for Transport and Environment)",
       "distractors": [
-        "Technology for Employment",
-        "Telecommunications for Environment",
-        "Tourism and Education"
+        "Textiles and European",
+        "Tourismus für Europa",
+        "Travail et Électronique"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -36,9 +36,9 @@
       "acronym": "EDF",
       "correctName": "European Disability Forum",
       "distractors": [
-        "European Distribution Forum",
-        "European Dispensatories Forum",
-        "European Distribution Federation"
+        "Établissements Données Forum",
+        "Europäische Digitalisierung Föderation",
+        "Europäische Daten Fonds"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -64,9 +64,9 @@
       "acronym": "GDV",
       "correctName": "Gesamtverband der Deutschen Versicherungswirtschaft e.V.",
       "distractors": [
-        "Group Dairy Veterinary",
         "Group Dentists Veterinary",
-        "Group Defence Viticulture"
+        "Group Drivers Vocational",
+        "Group Dairy Viticulture"
       ],
       "hints": {
         "country": "GERMANY",
@@ -92,9 +92,9 @@
       "acronym": "IPPF EN",
       "correctName": "International Planned Parenthood Federation European Network",
       "distractors": [
-        "Institute Paper Platform and Fertilisers Economics Network",
-        "Institute Paints Paper Forestry and Education Network",
-        "Institute Ports for Producers Foundation Employment Network"
+        "Internationale Pêche pour Pêche Fruits Européenne Nutrition",
+        "Institut Pflege Patienten für Forscher Europäische Netzwerk",
+        "Initiative Paper Plastics Furniture and European Network"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -120,9 +120,9 @@
       "acronym": "OSAE",
       "correctName": "Ordem dos Solicitadores e dos Agentes de Execução",
       "distractors": [
-        "Organisation Shipping Association for Europe",
-        "Organisation Seed Agriculture for Europe",
-        "Organisation Surgical Alliance for Europe"
+        "Organisation Semences Alimentation pour l'Europe",
+        "Observatorium Sauberkeit Abfall für Europa",
+        "Observatory Steel Automotive for Europe"
       ],
       "hints": {
         "country": "PORTUGAL",
@@ -148,9 +148,9 @@
       "acronym": "WEI",
       "correctName": "Wind Energy Ireland",
       "distractors": [
-        "Workers European Institute",
-        "Watchmakers Employment Institute",
-        "Watchmakers European Institute"
+        "Watchmakers European Initiative",
+        "Wirtschaftsverband Europäischer Initiative",
+        "Wirtschaftsverband Europäischer Institut"
       ],
       "hints": {
         "country": "IRELAND",
@@ -174,9 +174,9 @@
       "acronym": "EAACI",
       "correctName": "European Academy of Allergy and Clinical Immunology",
       "distractors": [
-        "European Association Arbitration of Consumers Institute",
-        "European Aerospace Association for Cooperatives Institute",
-        "European Alliance and Arbitration Communications Institute"
+        "European Aviation of Automotive Construction International",
+        "Europäische Arbeitnehmer Arbeit und Chemie Institut",
+        "Europäische Aktien Apotheker für Chemie Initiative"
       ],
       "hints": {
         "country": "SWITZERLAND",
@@ -202,9 +202,9 @@
       "acronym": "ELIAMEP",
       "correctName": "Hellenic Foundation for European and Foreign Policy",
       "distractors": [
-        "European League Importers Accounting Mining and Engineers Platform",
-        "European Livestock and Institute Arbitration Mining Engineers Platform",
-        "European League Importers Aquaculture for Media Employment Platform"
+        "European Logistics and Importers Automotive Maritime Economics Platform",
+        "Europäische Landwirtschaft Industrie Arbeit und Metall Europäischer Papier",
+        "Europäische Landwirtschaft und Investoren Apotheker Maschinen Europäischer Papier"
       ],
       "hints": {
         "country": "GREECE",
@@ -230,9 +230,9 @@
       "acronym": "BayFOR",
       "correctName": "Bayerische Forschungsallianz (Bavarian Research Alliance) GmbH",
       "distractors": [
-        "Board Automotive and Youth Foundation Operators Roundtable",
-        "Board Arbitration and Youth Foundries Organisation Roundtable",
-        "Bureau Automotive Youth Forum and Observatory Roundtable"
+        "Board Agriculture Youth Forestry and Opticians Roundtable",
+        "Bureau Academies Youth for Fisheries Offshore Roundtable",
+        "Board Academies Youth Furniture for Offshore Roundtable"
       ],
       "hints": {
         "country": "GERMANY",
@@ -256,9 +256,9 @@
       "acronym": "UNL",
       "correctName": "Vereniging Universiteiten van Nederland",
       "distractors": [
-        "Union Nutrition League",
-        "Union Network League",
-        "Union Nurses League"
+        "Union Nucléaire Ligue",
+        "Union Navigation League",
+        "Union Netze Liga"
       ],
       "hints": {
         "country": "NETHERLANDS",
@@ -284,9 +284,9 @@
       "acronym": "ESTRO",
       "correctName": "European Society for Radiotherapy and Oncology",
       "distractors": [
-        "European Surgical Tyres and Recycling Organisation",
-        "European Sugar Timber and Road Organisation",
-        "European Shipping Telecommunications for Roundtable Organisation"
+        "Entreprises Sidérurgie des Textiles Renouvelables Organisation",
+        "Établissements Semences Télécommunications pour Retraite Organisation",
+        "Entreprises Semences et Travailleurs Retraite Organisation"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -312,9 +312,9 @@
       "acronym": "ICoCA",
       "correctName": "International Code of Conduct for Private Security Service Providers Association",
       "distractors": [
-        "Institute Committee Offshore of Catering Association",
-        "Institute Cement and Offshore Chemistry Association",
-        "Institute Catering and Opticians Communications Alliance"
+        "Internationale Charbon Offshore des Câbles Alliance",
+        "Initiative Charbon des Opticiens Compost Alliance",
+        "International Cooperatives for Offshore Crafts Alliance"
       ],
       "hints": {
         "country": "SWITZERLAND",
@@ -340,9 +340,9 @@
       "acronym": "WECF",
       "correctName": "Women Engage for a Common Future",
       "distractors": [
-        "Water Environment of Cosmetics Forum",
-        "Water Education and Construction Federation",
-        "Workers Economics and Catering Forum"
+        "Wirtschaftsverband Europäischer und Chemie Föderation",
+        "Wind European for Coal Federation",
+        "Workers European and Crafts Forum"
       ],
       "hints": {
         "country": "NETHERLANDS",
@@ -368,9 +368,9 @@
       "acronym": "HNEE",
       "correctName": "Hochschule für nachhaltige Entwicklung Eberswalde",
       "distractors": [
-        "Hardware Network Employment for Europe",
-        "Hardware Nurses Exporters for Europe",
-        "Health Notaries Economics for Europe"
+        "Hydrogène Nucléaire Électricité pour l'Europe",
+        "Hôpitaux Nutrition Eau pour l'Europe",
+        "Hôpitaux Navigation Économie pour l'Europe"
       ],
       "hints": {
         "country": "GERMANY",
@@ -396,9 +396,9 @@
       "acronym": "NHFHI",
       "correctName": "Nadacia Habitat for Humanity International",
       "distractors": [
-        "Network Hotels Foundries of Hydrology Institute",
-        "Network Hydrogen and Footwear Hotels Institute",
-        "Network Hydrology and Furniture Hardware Institute"
+        "Nucléaire Hydrogène Formation pour Hydrogène Initiative",
+        "Nutrition Hôpitaux des Fruits Hôpitaux Internationale",
+        "Network Health for Fruit Hydrology Initiative"
       ],
       "hints": {
         "country": "SLOVAKIA",
@@ -424,9 +424,9 @@
       "acronym": "NP",
       "correctName": "Nonviolent Peaceforce",
       "distractors": [
-        "Nurses for Producers",
-        "Nuclear for Plastics",
-        "Network for Pharmacists"
+        "Nucléaire et Propreté",
+        "Nutrition pour Pharmacie",
+        "Network and Plastics"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -452,9 +452,9 @@
       "acronym": "BGCI",
       "correctName": "Botanic Gardens Conservation International",
       "distractors": [
-        "Bureau Gas of Cosmetics Institute",
-        "Bureau Glass and Construction Institute",
-        "Board Grain and Cooperatives Institute"
+        "Bureau Gaz et Câbles Internationale",
+        "Bureau Gaz des Céréales Institut",
+        "Bureau Guilds and Crafts Initiative"
       ],
       "hints": {
         "country": "UNITED KINGDOM",
@@ -480,9 +480,9 @@
       "acronym": "ASL",
       "correctName": "Association Stéphane Lamart",
       "distractors": [
-        "Alliance Steel League",
-        "Alliance Sports League",
-        "Association Syndicates League"
+        "Alliance Solaire Ligue",
+        "Association Santé Ligue",
+        "Academy Schools League"
       ],
       "hints": {
         "country": "FRANCE",
@@ -507,9 +507,9 @@
       "acronym": "HIBCC",
       "correctName": "Health Industry Business Communications Council",
       "distractors": [
-        "Hardware Initiative Boating of Catering Confederation",
-        "Hardware Industry and Biotechnology Chemistry Confederation",
-        "Health Iron and Brick Communications Committee"
+        "Hydrogène Industrie Banques des Câbles Comité",
+        "Hôpitaux Infirmières des Brasseurs Câbles Coalition",
+        "Hospitals Inventors of Brewers Clinics Committee"
       ],
       "hints": {
         "country": "UNITED STATES",
@@ -534,9 +534,9 @@
       "acronym": "APH",
       "correctName": "Alliance for Public Health",
       "distractors": [
-        "Alliance Producers Hardware",
-        "Alliance Plastics Hauliers",
-        "Association Pharmacists Hydrology"
+        "Alliance Propreté Hydrogène",
+        "Association Pharmacie Hôpitaux",
+        "Academy Plastics Hydrogen"
       ],
       "hints": {
         "country": "UKRAINE",
@@ -562,9 +562,9 @@
       "acronym": "INL",
       "correctName": "International Iberian Nanotechnology Laboratory",
       "distractors": [
-        "Institute Network League",
-        "Institute Nurses League",
-        "Institute Notaries League"
+        "Internationale Nucléaire Ligue",
+        "Initiative Nutrition Ligue",
+        "International Nurses League"
       ],
       "hints": {
         "country": "PORTUGAL",
@@ -590,9 +590,9 @@
       "acronym": "SUHF",
       "correctName": "Association of Swedish Higher Education Institutions",
       "distractors": [
-        "Surgical Union of Hardware Forum",
-        "Sugar Utilities and Hauliers Federation",
-        "Steel Underwriters and Hydrology Forum"
+        "Société Universités et Hydrogène Forum",
+        "Syndicat Universités des Hôpitaux Fédération",
+        "Software Universities and Hydrogen Forum"
       ],
       "hints": {
         "country": "SWEDEN",
@@ -616,9 +616,9 @@
       "acronym": "FVMCS",
       "correctName": "Fondazione Hallgarten-Franchetti Centro studi Villa Montesca",
       "distractors": [
-        "Forum Vehicle Media of Catering Seed",
-        "Forum Veterinary and Museums Chemistry Steel",
-        "Federation Vintners and Meat Communications Sawmills"
+        "Forum Viande Machines des Câbles Société",
+        "Fondation Vétérinaires des Médecins Câbles Société",
+        "Foundation Vocational for Medicines Cooperatives Steel"
       ],
       "hints": {
         "country": "ITALY",
@@ -644,9 +644,9 @@
       "acronym": "GMF - TF",
       "correctName": "The German Marshall Fund of the United States - The Transatlantic Foundation",
       "distractors": [
-        "Group Media and Foundation Tyres Forum",
-        "Group Machinery and Film Textiles Federation",
-        "Group Mining and Forestry Transport Federation"
+        "Group Media Forestry and Telecommunications Foundation",
+        "Groupe Médecine Fruits et Textiles Fondation",
+        "Groupe Médecins Finance pour Tourisme Forum"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -672,9 +672,9 @@
       "acronym": "ASF",
       "correctName": "Avocats Sans Frontières",
       "distractors": [
-        "Association Sawmills Federation",
-        "Alliance Seed Forum",
-        "Alliance Sports Federation"
+        "Alliance Software Federation",
+        "Association Santé Fédération",
+        "Association Santé Fondation"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -700,9 +700,9 @@
       "acronym": "OGP",
       "correctName": "Open Government Partnership Secretariat",
       "distractors": [
-        "Organisation Geologists Platform",
-        "Organisation Gas Platform",
-        "Organisation Grain Platform"
+        "Organisation Glass Platform",
+        "Observatoire Gaz Plateforme",
+        "Observatory Guilds Platform"
       ],
       "hints": {
         "country": "UNITED STATES",
@@ -728,9 +728,9 @@
       "acronym": "GIG_PIB",
       "correctName": "Główny Instytut Górnictwa-Państwowy Instytut Badawczy",
       "distractors": [
-        "Group Investors for Glass Paper Importers Board",
-        "Group Insurance for Grain Platform Industry Board",
-        "Group Iron Geologists Pharmacists of Importers Board"
+        "Groupe Investisseurs Gaz Propreté pour Informatique Bureau",
+        "Group Inventors Guilds and Plastics Investors Board",
+        "Group Industry Guilds Ports of Installers Bureau"
       ],
       "hints": {
         "country": "POLAND",
@@ -756,9 +756,9 @@
       "acronym": "HNA",
       "correctName": "Hellenic Naval Academy",
       "distractors": [
-        "Hotels Nuclear Association",
-        "Hardware Nutrition Alliance",
-        "Hardware Nurses Association"
+        "Hydrogen Nurses Association",
+        "Hydrologie Nature Association",
+        "Hôpitaux Nutrition Association"
       ],
       "hints": {
         "country": "GREECE",
@@ -784,9 +784,9 @@
       "acronym": "DWA",
       "correctName": "Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall",
       "distractors": [
-        "Defence Wine Association",
-        "Distribution Wholesalers Alliance",
-        "Distribution Waste Association"
+        "Digital Wheat Association",
+        "Daten Winzer Allianz",
+        "Digitalisierung Wasser Allianz"
       ],
       "hints": {
         "country": "GERMANY",
@@ -812,9 +812,9 @@
       "acronym": "ICARS",
       "correctName": "International Centre for Antimicrobial Resistance Solutions",
       "distractors": [
-        "Institute Consumers and Academy Research Sawmills",
-        "Institute Committee and Arbitration Research Sports",
-        "Institute Ceramics and Automotive Roundtable Shipping"
+        "Initiative Cosmetics Automotive and Road Software",
+        "Institut Compost Assainissement et Recyclage Syndicat",
+        "Institut Ciment Agriculture pour Rail Société"
       ],
       "hints": {
         "country": "DENMARK",
@@ -840,9 +840,9 @@
       "acronym": "BIG",
       "correctName": "Breast International Group",
       "distractors": [
-        "Board Investors Group",
-        "Bureau Initiative Group",
-        "Bureau Insurance Group"
+        "Board Inventors Group",
+        "Bureau Investisseurs Groupe",
+        "Bureau Infirmières Groupe"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -868,9 +868,9 @@
       "acronym": "WRAP",
       "correctName": "Waste & Resources Action Programme",
       "distractors": [
-        "Wholesalers Retailers and Academy Platform",
-        "Water Rail and Arbitration Platform",
-        "Water Recycling and Automotive Platform"
+        "Water Refuse for Automotive Platform",
+        "Wine Renewables for Academies Platform",
+        "Wine Retailers of Agriculture Platform"
       ],
       "hints": {
         "country": "UNITED KINGDOM",
@@ -896,9 +896,9 @@
       "acronym": "ANA",
       "correctName": "ACCIONA, S.A.",
       "distractors": [
-        "Association Nuclear Alliance",
-        "Alliance Nutrition Association",
-        "Alliance Nurses Association"
+        "Alliance Nurses Association",
+        "Association Nature Alliance",
+        "Association Nutrition Alliance"
       ],
       "hints": {
         "country": "SPAIN",
@@ -924,9 +924,9 @@
       "acronym": "DSNA",
       "correctName": "Direction des Services de la Navigation Aérienne",
       "distractors": [
-        "Defence Sawmills and Nutrition Association",
-        "Distribution Seed and Notaries Association",
-        "Distribution Sports and Nurses Association"
+        "Digital Software for Nuclear Association",
+        "Délégation Santé et Nature Association",
+        "Délégation Santé et Nutrition Association"
       ],
       "hints": {
         "country": "FRANCE",
@@ -952,9 +952,9 @@
       "acronym": "IWGIA",
       "correctName": "International Work Group for Indigenous Affairs",
       "distractors": [
-        "Institute Wine and Glass Insurance Alliance",
-        "Institute Wholesalers and Galleries Industry Association",
-        "Institute Waste and Grain Initiative Association"
+        "Institut Winzer Gesundheit und Industrie Arbeitsgemeinschaft",
+        "Institut Wasser Gewässer für Industrie Allianz",
+        "Institute Watchmakers and Glass Industry Association"
       ],
       "hints": {
         "country": "DENMARK",
@@ -980,9 +980,9 @@
       "acronym": "FNH",
       "correctName": "Fondation pour la Nature et l'Homme",
       "distractors": [
-        "Federation Nuclear Hotels",
-        "Forum Nutrition Hydrology",
-        "Forum Nurses Hydrogen"
+        "Forum Nurses Hydrogen",
+        "Fédération Nature Hydrologie",
+        "Fédération Nutrition Hôpitaux"
       ],
       "hints": {
         "country": "FRANCE",
@@ -1008,9 +1008,9 @@
       "acronym": "GC",
       "correctName": "Turkish Green Crescent Society",
       "distractors": [
-        "Glass and Consumers",
-        "Geologists for Committee",
-        "Geologists and Ceramics"
+        "Group and Cosmetics",
+        "Groupe pour Compost",
+        "Groupe pour Ciment"
       ],
       "hints": {
         "country": "TURKEY",
@@ -1036,9 +1036,9 @@
       "acronym": "IEN",
       "correctName": "Irish Environmental Network",
       "distractors": [
-        "Institute Engineers Network",
-        "Institute Environment Network",
-        "Institute Education Network"
+        "Initiative European Network",
+        "Institut Européen Nature",
+        "Institut Européen Nutrition"
       ],
       "hints": {
         "country": "IRELAND",
@@ -1064,9 +1064,9 @@
       "acronym": "DCU",
       "correctName": "Dublin City University",
       "distractors": [
-        "Defence Consumers Union",
-        "Distribution Committee Union",
-        "Distribution Ceramics Union"
+        "Digital Cosmetics Union",
+        "Délégation Compost Union",
+        "Délégation Ciment Union"
       ],
       "hints": {
         "country": "IRELAND",
@@ -1092,9 +1092,9 @@
       "acronym": "EAA",
       "correctName": "Umweltbundesamt GmbH - Environment Agency Austria",
       "distractors": [
-        "European Academy Alliance",
-        "European Aviation Alliance",
-        "European Accounting Alliance"
+        "European Actuaries Association",
+        "Entreprises Assainissement Association",
+        "European Academies Alliance"
       ],
       "hints": {
         "country": "AUSTRIA",
@@ -1120,9 +1120,9 @@
       "acronym": "ATB",
       "correctName": "Leibniz-Institut für Agrartechnik und Bioökonomie e.V.",
       "distractors": [
-        "Association Timber Board",
-        "Alliance Textiles Bureau",
-        "Alliance Trade Board"
+        "Alliance Technology Board",
+        "Association Turbines Bureau",
+        "Academy Trade Board"
       ],
       "hints": {
         "country": "GERMANY",
@@ -1148,9 +1148,9 @@
       "acronym": "UK",
       "correctName": "Univerzita Komenského v Bratislave",
       "distractors": [
-        "Utilities and Kilns",
-        "Universities for Knowledge",
-        "Universities and Keels"
+        "Union and Knowledge",
+        "Union und Kliniken",
+        "Union und Klima"
       ],
       "hints": {
         "country": "SLOVAKIA",
@@ -1176,9 +1176,9 @@
       "acronym": "CAIF",
       "correctName": "Cooperative AI Foundation",
       "distractors": [
-        "Confederation Accounting and Industry Federation",
-        "Council Academy and Importers Federation",
-        "Council Automotive and Insurance Federation"
+        "Conseil Assainissement et Industrie Fondation",
+        "Confédération Assainissement des Infirmières Fédération",
+        "Coalition Academies and Investors Foundation"
       ],
       "hints": {
         "country": "UNITED KINGDOM",
@@ -1203,9 +1203,9 @@
       "acronym": "COEC",
       "correctName": "Comité Olímpico Ecuatoriano",
       "distractors": [
-        "Council Offshore and European Confederation",
-        "Confederation Offshore and Education Council",
-        "Council Observatory and Energy Confederation"
+        "Confédération Offshore et Européenne Coalition",
+        "Council Offshore and European Coalition",
+        "Conseil Opticiens pour Européen Confédération"
       ],
       "hints": {
         "country": "ECUADOR",
@@ -1229,9 +1229,9 @@
       "acronym": "GCERF",
       "correctName": "Global Community Engagement and Resilience Fund",
       "distractors": [
-        "Group Consumers and European Rail Federation",
-        "Group Communications for Education Recycling Federation",
-        "Group Committee and Energy Research Forum"
+        "Groupe Charbon Européen et Renouvelables Fédération",
+        "Group Credit and European Retailers Foundation",
+        "Groupe Compost et Européen Recyclage Fondation"
       ],
       "hints": {
         "country": "SWITZERLAND",
@@ -1257,9 +1257,9 @@
       "acronym": "ESE",
       "correctName": "European Society of Endocrinology",
       "distractors": [
-        "European Sawmills for Europe",
-        "European Sugar for Europe",
-        "European Seed for Europe"
+        "Entreprises Solaire pour l'Europe",
+        "Entreprises Santé pour l'Europe",
+        "Entreprises Sidérurgie pour l'Europe"
       ],
       "hints": {
         "country": "UNITED KINGDOM",
@@ -1285,9 +1285,9 @@
       "acronym": "WWF PL",
       "correctName": "Fundacja WWF Polska",
       "distractors": [
-        "Waste Wine and Federation Producers League",
-        "Workers Wine for Forestry Plastics League",
-        "Waste Wholesalers and Fisheries Plastics League"
+        "Wind Waste Farmers and Pensions League",
+        "Wine Water and Finance Pensions League",
+        "Wirtschaftsverband Winzer für Fischerei Papier Liga"
       ],
       "hints": {
         "country": "POLAND",
@@ -1313,9 +1313,9 @@
       "acronym": "MTB",
       "correctName": "Mind the Bridge",
       "distractors": [
-        "Maritime Timber Board",
-        "Manufacturers Tourism Board",
-        "Maritime Textiles Board"
+        "Mouvement Télécommunications Bureau",
+        "Machinery Turbines Board",
+        "Maschinen Textilien Bundesverband"
       ],
       "hints": {
         "country": "ITALY",
@@ -1339,9 +1339,9 @@
       "acronym": "HHC",
       "correctName": "Hope and Homes for Children",
       "distractors": [
-        "Hydrogen Hauliers Confederation",
-        "Health Hauliers Council",
-        "Hydrogen Hotels Council"
+        "Hydrogène Hydrogène Comité",
+        "Hydrologie Hydrologie Confédération",
+        "Handwerker Häfen Chemie"
       ],
       "hints": {
         "country": "UNITED KINGDOM",
@@ -1367,9 +1367,9 @@
       "acronym": "ETUC",
       "correctName": "EUROPEAN TRADE UNION CONFEDERATION",
       "distractors": [
-        "European Tyres and Union Council",
-        "European Textiles and Utilities Council",
-        "European Training and Union Confederation"
+        "Établissements Textiles et Universités Conseil",
+        "Europäische Tourismus und Umwelt Chemie",
+        "European Textiles for Utilities Coalition"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1395,9 +1395,9 @@
       "acronym": "A.I.S.E.",
       "correctName": "Association Internationale de la Savonnerie, de la Détergence et des Produits d'Entretien",
       "distractors": [
-        "Alliance Institute Seed for Europe",
-        "Alliance Iron Sports for Europe",
-        "Association Insurance Steel for Europe"
+        "Arbeitsgemeinschaft Industrie Schifffahrt für Europa",
+        "Association Infirmières Solaire pour l'Europe",
+        "Alliance Importers Surgical for Europe"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1423,9 +1423,9 @@
       "acronym": "ESWET",
       "correctName": "European Suppliers of Waste-to-Energy Technology",
       "distractors": [
-        "European Sugar Workers and Energy Teachers",
-        "European Sugar of Water Education Tourism",
-        "European Sawmills Wine and Energy Textiles"
+        "European Savings Wind for Economics Technology",
+        "Europäische Saatgut für Wein Europäischer Technologie",
+        "Europäische Software und Wissenschaft Europäischer Technologie"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1451,9 +1451,9 @@
       "acronym": "COCERAL",
       "correctName": "Comité du commerce des céréales, aliments du bétail, oléagineux, huile d'olive, huiles et graisses et agrofournitures de l'U.E.",
       "distractors": [
-        "Council Opticians Communications Environment for Road Aquaculture League",
-        "Council Organisation and Confederation European Recycling Academy League",
-        "Council Opticians Catering European Rail and Aviation League"
+        "Confédération Opticiens et Chercheurs Européenne Renouvelables Assurance Ligue",
+        "Conseil Offshore Charbon Européen et Renouvelables Automobile Ligue",
+        "Confédération Offshore Chercheurs pour Européenne Retraite Assainissement Ligue"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1479,9 +1479,9 @@
       "acronym": "FEDIOL",
       "correctName": "The EU Vegetable Oil and Proteinmeal Industry",
       "distractors": [
-        "Federation Economics Distribution Iron and Organisation League",
-        "Federation Engineers Dredging of Importers Operators League",
-        "Federation Engineers Dispensatories Insurance of Operators League"
+        "Foundation European Dentists Investors for Opticians League",
+        "Fédération Européenne Dentistes Infirmières des Opticiens Ligue",
+        "Föderation Europäische für Digitalisierung Ingenieure Obst Liga"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1507,9 +1507,9 @@
       "acronym": "CEPE",
       "correctName": "European Council of the Paint, Printing Ink and Artists' Colours Industry",
       "distractors": [
-        "Committee European Platform for Europe",
-        "Committee Education Paints for Europe",
-        "Council Employment Publishers for Europe"
+        "Chemie Europäische Pharmazie für Europa",
+        "Chemie Europäischer Pharmazie für Europa",
+        "Comité Européen Plastiques pour l'Europe"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1534,9 +1534,9 @@
       "acronym": "EIGA",
       "correctName": "European Industrial Gases Association AISBL",
       "distractors": [
-        "European Insurance and Glass Association",
-        "European Institute of Gas Alliance",
-        "European Insurance and Glass Alliance"
+        "Entreprises Infirmières pour Gaz Alliance",
+        "Entreprises Investisseurs pour Gaz Association",
+        "Établissements Investisseurs et Gaz Alliance"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1562,9 +1562,9 @@
       "acronym": "A.SPIRE",
       "correctName": "Association for Sustainable Process Industry through Resource and Energy Efficiency",
       "distractors": [
-        "Association Sports and Pharmacists Institute Recycling for Europe",
-        "Association Sugar of Producers Investors Recycling for Europe",
-        "Alliance Sports and Paints Importers Roundtable for Europe"
+        "Association Surgical and Patients Insurance Road for Europe",
+        "Alliance Savings and Pensions Insurance Retailers for Europe",
+        "Arbeitsgemeinschaft Schifffahrt und Patienten Investoren Reifen für Europa"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1590,9 +1590,9 @@
       "acronym": "AFEMS",
       "correctName": "Association des Fabricants Européens de Munitions de Sport",
       "distractors": [
-        "Association Fertilisers and Environment Media Seed",
-        "Association Film and Environment Museums Surgical",
-        "Association Footwear and European Museums Sports"
+        "Alliance Foundries and European Machinery Steel",
+        "Alliance Formation Européenne pour Médecine Société",
+        "Alliance Finance European of Media Software"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1618,9 +1618,9 @@
       "acronym": "FEEM",
       "correctName": "Federation of European Explosives Manufacturers",
       "distractors": [
-        "Federation Environment of Exporters Meat",
-        "Forum Exporters and Education Manufacturers",
-        "Federation Engineers and Environment Museums"
+        "Foundation European and Electricity Medicines",
+        "Fédération Européenne et Éducation Mouvement",
+        "Foundation European for Electronics Media"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1646,9 +1646,9 @@
       "acronym": "ETUCE",
       "correctName": "European Trade Union Committee for Education",
       "distractors": [
-        "European Timber of Union Ceramics for Europe",
-        "European Technology and Underwriters Coalition for Europe",
-        "European Tourism of Utilities Coalition for Europe"
+        "Établissements Tourisme des Universités Conducteurs pour l'Europe",
+        "Établissements Tourisme des Universités Crédit pour l'Europe",
+        "Entreprises Télécommunications et Universités Chimie pour l'Europe"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1674,9 +1674,9 @@
       "acronym": "EPRA",
       "correctName": "European Public Real Estate Association",
       "distractors": [
-        "European Paints and Recycling Alliance",
-        "European Publishers and Refiners Association",
-        "European Ports for Recycling Association"
+        "Europäische Pflege für Recycling Allianz",
+        "Entreprises Papier des Routiers Alliance",
+        "European Plastics of Research Academy"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1702,9 +1702,9 @@
       "acronym": "CPME",
       "correctName": "Confédération des Petites et Moyennes Entreprises",
       "distractors": [
-        "Confederation Plastics Manufacturers for Europe",
-        "Confederation Ports Meat for Europe",
-        "Committee Poultry Machinery for Europe"
+        "Coalition Plastics Mining for Europe",
+        "Chemie Patienten Medien für Europa",
+        "Conseil Propreté Médecine pour l'Europe"
       ],
       "hints": {
         "country": "FRANCE",
@@ -1730,9 +1730,9 @@
       "acronym": "CEC",
       "correctName": "Conference of European Churches",
       "distractors": [
-        "Confederation Employment Committee",
-        "Confederation European Council",
-        "Council Exporters Committee"
+        "Coalition European Confederation",
+        "Conseil Européen Confédération",
+        "Coalition European Committee"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1758,9 +1758,9 @@
       "acronym": "ENPA",
       "correctName": "European Newspaper Publishers' Association",
       "distractors": [
-        "European Nuclear of Platform Association",
-        "European Nurses of Platform Alliance",
-        "European Nurses and Producers Alliance"
+        "Europäische Natur für Patienten Arbeitsgemeinschaft",
+        "European Nurses and Plastics Academy",
+        "Europäische Natur und Patienten Arbeitsgemeinschaft"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1786,9 +1786,9 @@
       "acronym": "EuPIA",
       "correctName": "European Printing Ink Association",
       "distractors": [
-        "European Utilities and Platform Insurance Association",
-        "European Underwriters of Publishers Initiative Alliance",
-        "European Underwriters and Ports Investors Association"
+        "Europäische Umwelt und Papier Industrie Arbeitsgemeinschaft",
+        "Europäische Universitäten für Pharmazie Ingenieure Allianz",
+        "European Universities and Poultry Investors Association"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1814,9 +1814,9 @@
       "acronym": "EBB",
       "correctName": "European Biodiesel Board",
       "distractors": [
-        "European Beverages Bureau",
+        "European Brokers Bureau",
         "European Biogas Board",
-        "European Brewers Bureau"
+        "European Broadband Bureau"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -1842,9 +1842,9 @@
       "acronym": "EABA",
       "correctName": "EUROPEAN ALGAE BIOMASS ASSOCIATION",
       "distractors": [
-        "European Arbitration and Beverages Alliance",
-        "European Aquaculture of Brick Alliance",
-        "European Agriculture and Boating Association"
+        "European Academies for Biogas Academy",
+        "European Actuaries and Brokers Alliance",
+        "European Agriculture and Beverages Alliance"
       ],
       "hints": {
         "country": "ITALY",
@@ -1869,9 +1869,9 @@
       "acronym": "JRAIA",
       "correctName": "The Japan Refrigeration and Air Conditioning Industry Association",
       "distractors": [
-        "Journalists Road and Association Investors Alliance",
-        "Jurists Refiners for Arbitration Insurance Alliance",
-        "Journalists Recycling of Arbitration Iron Alliance"
+        "Journalistes Renouvelables des Artisans Industrie Association",
+        "Journalisten Rente und Abfall Ingenieure Allianz",
+        "Justice Renouvelables Automobile des Infirmières Alliance"
       ],
       "hints": {
         "country": "JAPAN",
@@ -1897,9 +1897,9 @@
       "acronym": "NVM",
       "correctName": "Nederlandse Coöperatieve Vereniging voor Makelaars en Taxateurs in onroerende goederen",
       "distractors": [
-        "Network Vintners Manufacturers",
-        "Network Viticulture Meat",
-        "Network Veterinary Museums"
+        "Nature Verre Mouvement",
+        "Netzwerk Versicherungen Medien",
+        "Nutrition Vétérinaires Mouvement"
       ],
       "hints": {
         "country": "NETHERLANDS",
@@ -1925,9 +1925,9 @@
       "acronym": "ASLB",
       "correctName": "ASL Airlines Belgium",
       "distractors": [
-        "Association Syndicates and League Bureau",
-        "Alliance Sawmills and Lighting Bureau",
-        "Association Sports and Lawyers Bureau"
+        "Association Sidérurgie pour Lait Bureau",
+        "Arbeitsgemeinschaft Software und Luftfahrt Büro",
+        "Alliance Soins et Logistique Bureau"
       ],
       "hints": {
         "country": "IRELAND",
@@ -1953,9 +1953,9 @@
       "acronym": "GISBIR",
       "correctName": "Turkish Shipbuilders' Association",
       "distractors": [
-        "Group Iron Suppliers for Boating Institute Roundtable",
-        "Group Importers Scientists Boating and Investors Roundtable",
-        "Group Insurance Scientists Brick for Investors Roundtable"
+        "Groupe Industrie Sidérurgie des Bijoutiers Industrie Réseau",
+        "Group Industry Sanitation Beverages for Inventors Roundtable",
+        "Gruppe Industrie Sauberkeit und Beschäftigung Ingenieure Rat"
       ],
       "hints": {
         "country": "TURKEY",
@@ -1981,9 +1981,9 @@
       "acronym": "ANNF",
       "correctName": "Asociación Navarra Nuevo Futuro",
       "distractors": [
-        "Association Notaries and Network Forum",
-        "Alliance Nuclear and Notaries Forum",
-        "Association Nurses and Notaries Forum"
+        "Association Nature pour Nutrition Forum",
+        "Arbeitsgemeinschaft Natur und Netze Fonds",
+        "Alliance Nutrition et Nutrition Forum"
       ],
       "hints": {
         "country": "SPAIN",
@@ -2009,9 +2009,9 @@
       "acronym": "AAE",
       "correctName": "Abertis Autopistas España, S.A.",
       "distractors": [
-        "Association Aviation for Europe",
-        "Alliance Accounting for Europe",
-        "Association Automotive for Europe"
+        "Association Artisans pour l'Europe",
+        "Arbeitsgemeinschaft Ausbildung für Europa",
+        "Alliance Agriculture pour l'Europe"
       ],
       "hints": {
         "country": "SPAIN",
@@ -2037,9 +2037,9 @@
       "acronym": "GRDF",
       "correctName": "Gaz Réseau Distribution France",
       "distractors": [
-        "Group Road and Doctors Forum",
-        "Group Refiners and Dispensatories Forum",
-        "Group Recycling and Diagnostics Forum"
+        "Groupe Routiers des Dentistes Forum",
+        "Gruppe Rente und Daten Fonds",
+        "Groupe Renouvelables et Dentistes Forum"
       ],
       "hints": {
         "country": "FRANCE",
@@ -2065,9 +2065,9 @@
       "acronym": "HVB",
       "correctName": "Hauptverband des Österreichischen Buchhandels",
       "distractors": [
-        "Hydrogen Vintners Board",
-        "Hauliers Viticulture Bureau",
-        "Hydrogen Veterinary Bureau"
+        "Hydrologie Verre Bureau",
+        "Handel Versicherungen Bundesverband",
+        "Hôpitaux Vétérinaires Bureau"
       ],
       "hints": {
         "country": "AUSTRIA",
@@ -2093,9 +2093,9 @@
       "acronym": "JADE",
       "correctName": "Association nationale Jeunes AiDants Ensemble",
       "distractors": [
-        "Journalists Aviation Doctors for Europe",
-        "Jurists Accounting Dispensatories for Europe",
-        "Journalists Automotive Diagnostics for Europe"
+        "Journalistes Artisans Données pour l'Europe",
+        "Journalisten Ausbildung Daten für Europa",
+        "Justice Agriculture Dentistes pour l'Europe"
       ],
       "hints": {
         "country": "FRANCE",
@@ -2120,9 +2120,9 @@
       "acronym": "geoland",
       "correctName": "Geo&Land Sh.p.k.",
       "distractors": [
-        "Group Economics Organisation Livestock Association and Nurses Distribution",
-        "Group Engineers Opticians and Labour Aquaculture Nutrition Dispensatories",
-        "Group Education Opticians Lighting Aerospace for Network Dredging"
+        "Groupe Européen Opticiens Logiciels des Artisans Navigation Délégation",
+        "Gruppe Europäischer und Obst Lehrer Ärzte Netze Daten",
+        "Groupe Européen Opticiens des Logiciels Artisans Nutrition Délégation"
       ],
       "hints": {
         "country": "KOSOVO (*)",
@@ -2148,9 +2148,9 @@
       "acronym": "KCR",
       "correctName": "Konecranes Plc",
       "distractors": [
-        "Keels Cooperatives Roundtable",
-        "Kilns Consumers Roundtable",
-        "Keels Cement Roundtable"
+        "Kammer Chemie Ring",
+        "Kammer Chemie Rat",
+        "Keels Clinics Roundtable"
       ],
       "hints": {
         "country": "FINLAND",
@@ -2176,9 +2176,9 @@
       "acronym": "CA",
       "correctName": "CITTADINANZATTIVA APS",
       "distractors": [
-        "Ceramics and Aviation",
-        "Consumers for Accounting",
-        "Cement for Automotive"
+        "Chemie und Ausbildung",
+        "Coalition pour Agriculture",
+        "Chemie für Abfall"
       ],
       "hints": {
         "country": "ITALY",
@@ -2204,9 +2204,9 @@
       "acronym": "CLC",
       "correctName": "Climate Leadership Coalition",
       "distractors": [
-        "Council Lawyers Committee",
-        "Council League Confederation",
-        "Committee Livestock Confederation"
+        "Coalition Logiciels Conseil",
+        "Comité Logistique Conseil",
+        "Council Landfill Committee"
       ],
       "hints": {
         "country": "FINLAND",
@@ -2232,9 +2232,9 @@
       "acronym": "FT",
       "correctName": "FORWARD THINKING",
       "distractors": [
-        "Fertilisers for Timber",
-        "Forestry and Transport",
-        "Foundries and Tourism"
+        "Forum des Télécommunications",
+        "Fondation pour Tourisme",
+        "Föderation für Transport"
       ],
       "hints": {
         "country": "UNITED KINGDOM",
@@ -2260,9 +2260,9 @@
       "acronym": "CLTB",
       "correctName": "Community Land Trust Brussel",
       "distractors": [
-        "Council Lawyers of Teachers Bureau",
-        "Council League and Textiles Bureau",
-        "Committee Livestock for Trade Board"
+        "Coalition Logiciels et Télécommunications Bureau",
+        "Comité Logistique des Transports Bureau",
+        "Chemie Luftfahrt und Technologie Bundesverband"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -2288,9 +2288,9 @@
       "acronym": "SPB-EICB",
       "correctName": "Stichting Projecten Binnenvaart, Expertise Innovatie Centrum Binnenvaart",
       "distractors": [
-        "Surgical Poultry Biotechnology Economics Importers for Cosmetics Board",
-        "Sports Platform and Biogas Employment Insurance Ceramics Bureau",
-        "Sugar Packaging Beverages and Energy Institute Catering Board"
+        "Société Papier Banque Européenne et Ingénieurs Chercheurs Bureau",
+        "Société Pneumatiques Boulangers Européenne pour Industrie Conducteurs Bureau",
+        "Stiftung Pharmazie Buchführung Europäische für Investoren Chemie Bundesverband"
       ],
       "hints": {
         "country": "NETHERLANDS",
@@ -2316,9 +2316,9 @@
       "acronym": "DVT",
       "correctName": "Deutscher Verband Tiernahrung e.V.",
       "distractors": [
-        "Distribution Vintners Teachers",
-        "Dairy Vehicle Textiles",
-        "Dredging Viticulture Trade"
+        "Direction Verre Télécommunications",
+        "Direction Véhicules Transports",
+        "Daten Versicherungen Technologie"
       ],
       "hints": {
         "country": "GERMANY",
@@ -2343,9 +2343,9 @@
       "acronym": "BBB",
       "correctName": "Bayerischer Brauerbund e. V.",
       "distractors": [
-        "Bureau Biotechnology Board",
-        "Board Bureau for Board",
-        "Bureau Brewers Board"
+        "Bundesverband Beschäftigung Büro",
+        "Board Broadband Bureau",
+        "Bundesverband Banken Büro"
       ],
       "hints": {
         "country": "GERMANY",
@@ -2371,9 +2371,9 @@
       "acronym": "CNCA",
       "correctName": "Coordinamento Nazionale Comunità di Accoglienza",
       "distractors": [
-        "Council Nuclear of Construction Alliance",
-        "Council Network and Chemistry Alliance",
-        "Committee Nuclear for Ceramics Association"
+        "Coalition Numérique et Carrières Association",
+        "Comité Navigation des Conducteurs Alliance",
+        "Chemie Netze und Chemie Allianz"
       ],
       "hints": {
         "country": "ITALY",
@@ -2399,9 +2399,9 @@
       "acronym": "EWOB",
       "correctName": "European Women on Boards",
       "distractors": [
-        "European Wine of Opticians Bureau",
-        "European Workers and Observatory Bureau",
-        "European Wine for Operators Board"
+        "Europäische Wissen für Obst Bundesverband",
+        "European Water and Offshore Bureau",
+        "Europäische Windkraft und Obst Bundesverband"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -2427,9 +2427,9 @@
       "acronym": "ECO SD",
       "correctName": "Federation of Egyptian Industries - Environmental Compliance Office",
       "distractors": [
-        "European Consumers Opticians and Syndicates Diagnostics",
-        "European Council for Observatory Sugar Distribution",
-        "European Communications Operators and Seed Doctors"
+        "Établissements Courtiers Opticiens et Semences Direction",
+        "Établissements Conducteurs pour Offshore Savoir Délégation",
+        "Europäische Chemie und Obst Solar Daten"
       ],
       "hints": {
         "country": "EGYPT",
@@ -2455,9 +2455,9 @@
       "acronym": "BSP",
       "correctName": "Związek Pracodawców Business & Science Poland",
       "distractors": [
-        "Bureau Sawmills Platform",
-        "Board Suppliers Platform",
-        "Bureau Sugar Platform"
+        "Bureau Sciences Partenariat",
+        "Bureau Soins Plateforme",
+        "Bundesverband Schifffahrt Papier"
       ],
       "hints": {
         "country": "POLAND",
@@ -2483,9 +2483,9 @@
       "acronym": "RHC-ETIP",
       "correctName": "The European Technology and Innovation Platform on Renewable Heating & Cooling",
       "distractors": [
-        "Roundtable Hauliers Construction Economics Teachers for Investors Platform",
-        "Roundtable Health and Coalition Employment Training Insurance Platform",
-        "Roundtable Hauliers Cement and Energy Transport Iron Platform"
+        "Réseau Hôpitaux Carrières Européen et Télécommunications Ingénieurs Partenariat",
+        "Réseau Hydrologie Conducteurs Européen des Transports Investisseurs Plateforme",
+        "Rat Handel Chemie Europäische für Tourismus Investoren Pflege"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -2510,9 +2510,9 @@
       "acronym": "THIE",
       "correctName": "Tea & Herbal Infusions Europe",
       "distractors": [
-        "Training Hauliers Importers for Europe",
-        "Trade Health Initiative for Europe",
-        "Tourism Hauliers Insurance for Europe"
+        "Tourisme Hydrologie Investisseurs pour l'Europe",
+        "Tourismus Handel Investoren für Europa",
+        "Tourismus Häfen Industrie für Europa"
       ],
       "hints": {
         "country": "GERMANY",
@@ -2538,9 +2538,9 @@
       "acronym": "ACC",
       "correctName": "Accurec Recycling GmbH",
       "distractors": [
-        "Alliance Consumers Committee",
-        "Association Council Confederation",
-        "Alliance Communications Council"
+        "Alliance Courtiers Comité",
+        "Alliance Conducteurs Conseil",
+        "Allianz Chemie Chemie"
       ],
       "hints": {
         "country": "GERMANY",
@@ -2566,9 +2566,9 @@
       "acronym": "LK",
       "correctName": "Luka Koper d.d.",
       "distractors": [
-        "Livestock for Kilns",
-        "Labour and Knowledge",
-        "Livestock and Kilns"
+        "Liga und Keramik",
+        "League and Knowledge",
+        "Liga für Kredit"
       ],
       "hints": {
         "country": "SLOVENIA",
@@ -2594,9 +2594,9 @@
       "acronym": "NB",
       "correctName": "Neuberger Berman Group LLC",
       "distractors": [
-        "Nurses for Brewers",
-        "Nurses and Board",
-        "Nuclear and Brewers"
+        "Numérique des Bijoutiers",
+        "Navigation pour Banque",
+        "Netzwerk für Banken"
       ],
       "hints": {
         "country": "UNITED STATES",
@@ -2622,9 +2622,9 @@
       "acronym": "PANSA",
       "correctName": "Polska Agencja Żeglugi Powietrznej",
       "distractors": [
-        "Platform Accounting Notaries and Syndicates Alliance",
-        "Platform Association for Nutrition Sugar Alliance",
-        "Platform Aquaculture Nurses and Seed Association"
+        "Partenariat Assurance Numérique et Semences Alliance",
+        "Partenariat Automobile pour Navigation Savoir Association",
+        "Pflege Aktien und Natur Solar Allianz"
       ],
       "hints": {
         "country": "POLAND",
@@ -2648,9 +2648,9 @@
       "acronym": "IPE",
       "correctName": "Instytut Polityki Energetycznej im. Ignacego Łukasiewicza",
       "distractors": [
-        "Institute Poultry for Europe",
-        "Institute Platform for Europe",
-        "Institute Packaging for Europe"
+        "Internationale Papier pour l'Europe",
+        "Initiative Pneumatiques pour l'Europe",
+        "Institut Pharmazie für Europa"
       ],
       "hints": {
         "country": "POLAND",
@@ -2675,9 +2675,9 @@
       "acronym": "NW",
       "correctName": "NexWafe GmbH",
       "distractors": [
-        "Nurses for Wine",
-        "Nurses and Workers",
-        "Nuclear and Wine"
+        "Netzwerk und Wissen",
+        "Network and Water",
+        "Netzwerk für Windkraft"
       ],
       "hints": {
         "country": "GERMANY",
@@ -2703,9 +2703,9 @@
       "acronym": "EFPIA",
       "correctName": "European Federation of Pharmaceutical Industries and Associations",
       "distractors": [
-        "European Forestry Publishers of Industry Alliance",
-        "European Foundation for Paper Industry Alliance",
-        "European Footwear Pharmacists and Importers Association"
+        "European Furniture Patients for Importers Academy",
+        "European Footwear Packaging of Inventors Association",
+        "European Forestry Publishers and Inventors Association"
       ],
       "hints": {
         "country": "LUXEMBOURG",
@@ -2731,9 +2731,9 @@
       "acronym": "FERMA",
       "correctName": "Federation of European Risk Management Associations",
       "distractors": [
-        "Forum Engineers and Retailers Manufacturers Association",
-        "Federation European Rail and Media Alliance",
-        "Federation Employment and Roundtable Manufacturers Alliance"
+        "Föderation Europäische und Rente Metall Allianz",
+        "Fondation Européenne des Renouvelables Métallurgie Alliance",
+        "Fédération Européenne Routes pour Métallurgie Association"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -2759,9 +2759,9 @@
       "acronym": "ETRMA",
       "correctName": "European Tyre & Rubber Manufacturers' Association",
       "distractors": [
-        "European Teachers Retailers of Machinery Alliance",
-        "European Technology and Roundtable Manufacturers Association",
-        "European Teachers Road and Manufacturers Association"
+        "Entreprises Travailleurs Recyclage et Métallurgie Alliance",
+        "Entreprises Turbines Renouvelables et Maritime Association",
+        "Entreprises Tourisme pour Retraite Métallurgie Alliance"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -2787,9 +2787,9 @@
       "acronym": "EBI",
       "correctName": "European Boating Industry",
       "distractors": [
-        "European Bureau Institute",
-        "European Brick Institute",
-        "European Board Institute"
+        "European Brewers Initiative",
+        "Europäische Beschäftigung Institut",
+        "European Brewers International"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -2815,9 +2815,9 @@
       "acronym": "FINAT",
       "correctName": "Féderation INternationale des fabricants et transformateurs d'Adhésifs et Thermocollants sur papiers et autres supports",
       "distractors": [
-        "Forum Investors and Nuclear Alliance Technology",
-        "Federation Institute Nutrition and Aquaculture Teachers",
-        "Federation Investors and Network Association Teachers"
+        "Föderation Investoren und Netze Aktien Transport",
+        "Fondation Ingénieurs pour Nucléaire Agriculture Turbines",
+        "Forum Industrie et Navigation Automobile Textiles"
       ],
       "hints": {
         "country": "NETHERLANDS",
@@ -2842,9 +2842,9 @@
       "acronym": "EUWEP",
       "correctName": "European Union Of Wholesale with Eggs, Egg Products and Poultry and Game",
       "distractors": [
-        "European Utilities Watchmakers and Engineers Platform",
-        "European Union of Wholesalers Economics Platform",
-        "European Utilities Waste of Environment Platform"
+        "Europäische Universitäten Winzer für Europäischer Papier",
+        "European Underwriters Waste and Engineers Platform",
+        "European Universities Workers for Education Platform"
       ],
       "hints": {
         "country": "NETHERLANDS",
@@ -2870,9 +2870,9 @@
       "acronym": "ETAD",
       "correctName": "Ecological and Toxicological Association of Dyes and Organic Pigments Manufacturers",
       "distractors": [
-        "European Technology of Aquaculture Dispensatories",
-        "European Trade and Accounting Defence",
-        "European Telecommunications and Aviation Dredging"
+        "Établissements Turbines et Assurance Direction",
+        "Entreprises Transports pour Assainissement Délégation",
+        "European Trade and Agriculture Dentists"
       ],
       "hints": {
         "country": "SWITZERLAND",
@@ -2898,9 +2898,9 @@
       "acronym": "IFRA",
       "correctName": "International Fragrance Association",
       "distractors": [
-        "Institute Foundation and Road Association",
-        "Institute Fertilisers for Research Alliance",
-        "Institute Furniture and Roundtable Association"
+        "Institut Fruits pour Recyclage Alliance",
+        "Initiative Fleisch für Rente Allianz",
+        "Initiative Fahrzeuge und Reifen Arbeitsgemeinschaft"
       ],
       "hints": {
         "country": "SWITZERLAND",
@@ -2926,9 +2926,9 @@
       "acronym": "ISOPA",
       "correctName": "European Diisocyanate and Polyol Producers Association",
       "distractors": [
-        "Institute Scientists and Opticians Publishers Alliance",
-        "Institute Shipping Offshore for Paper Association",
-        "Institute Surgical and Operators Platform Association"
+        "International Scientists Offshore of Power Academy",
+        "Initiative Semences Opticiens pour Pêche Association",
+        "Institut Sidérurgie pour Offshore Papier Alliance"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -2954,9 +2954,9 @@
       "acronym": "EFCC",
       "correctName": "European Federation for Construction Chemicals",
       "distractors": [
-        "European Foundation and Ceramics Confederation",
-        "European Fertilisers and Communications Council",
-        "European Furniture and Council Confederation"
+        "Entreprises Fruits pour Compost Coalition",
+        "European Footwear of Chemistry Council",
+        "Entreprises Fruits et Charbon Conseil"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -2982,9 +2982,9 @@
       "acronym": "PGEU",
       "correctName": "Pharmaceutical Group of the European Union",
       "distractors": [
-        "Platform Galleries of Engineers Union",
-        "Platform Geologists for European Union",
-        "Platform Grain and European Union"
+        "Partenariat Gaz pour Européen Union",
+        "Plateforme Gaz et Européenne Union",
+        "Papier Geld und Europäische Union"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3007,9 +3007,9 @@
       "acronym": "EUROMOT",
       "correctName": "European Association of Internal Combustion Engine and Alternative Powertrain Manufacturers",
       "distractors": [
-        "European Underwriters Refiners Organisation Museums of Observatory Technology",
-        "European Utilities Road Organisation and Meat Offshore Training",
-        "European Utilities Road of Organisation Media Operators Teachers"
+        "Entreprises Universités et Routes Offshore Médias Opticiens Travail",
+        "Europäische Universitäten Recycling Obst Milch und Obst Textilien",
+        "Europäische Universitäten Recycling Obst Medizin und Obst Textilien"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3035,9 +3035,9 @@
       "acronym": "EUMA",
       "correctName": "European Mountaineering Associations",
       "distractors": [
-        "European Universities and Media Association",
-        "European Underwriters and Museums Alliance",
-        "European Underwriters of Media Alliance"
+        "European Underwriters and Meat Alliance",
+        "Europäische Umwelt und Medien Arbeitsgemeinschaft",
+        "Établissements Universités et Métallurgie Alliance"
       ],
       "hints": {
         "country": "GERMANY",
@@ -3063,9 +3063,9 @@
       "acronym": "CAE",
       "correctName": "Culture Action Europe",
       "distractors": [
-        "Confederation Aviation for Europe",
-        "Confederation Arbitration for Europe",
-        "Council Automotive for Europe"
+        "Confederation Actuaries for Europe",
+        "Committee Academies for Europe",
+        "Conseil Automobile pour l'Europe"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3091,9 +3091,9 @@
       "acronym": "DSLS",
       "correctName": "Danish Society for a Living Sea",
       "distractors": [
-        "Doctors Syndicates and Lighting Steel",
-        "Dentists Scientists and League Shipping",
-        "Distribution Sports and Livestock Seed"
+        "Dairy Students and Labour Science",
+        "Drivers Scientists and Learning Students",
+        "Délégation Santé pour Logistique Société"
       ],
       "hints": {
         "country": "DENMARK",
@@ -3116,9 +3116,9 @@
       "acronym": "IGV",
       "correctName": "Industriegaseverband e.V.",
       "distractors": [
-        "Institute Grain Viticulture",
-        "Institute Geologists Vehicle",
-        "Institute Glass Veterinary"
+        "Institute Guilds Vocational",
+        "International Grain Veterinary",
+        "Institut Gaz Vétérinaires"
       ],
       "hints": {
         "country": "GERMANY",
@@ -3144,9 +3144,9 @@
       "acronym": "DG",
       "correctName": "Deutsche Glasfaser Holding GmbH",
       "distractors": [
-        "Distribution for Grain",
-        "Doctors and Geologists",
-        "Dairy and Glass"
+        "Dairy and Guilds",
+        "Drivers for Grain",
+        "Délégation pour Gaz"
       ],
       "hints": {
         "country": "GERMANY",
@@ -3172,9 +3172,9 @@
       "acronym": "FEACO",
       "correctName": "Fédération Européenne des Associations de Conseil en Organisation",
       "distractors": [
-        "Federation Economics Aviation for Committee Organisation",
-        "Federation Exporters of Alliance Chemistry Organisation",
-        "Forum Education for Aquaculture Coalition Organisation"
+        "Federation European for Accounting Cooperatives Observatory",
+        "Foundation European Academies and Construction Organisation",
+        "Fédération Européenne pour Automobile Coopératives Organisation"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3200,9 +3200,9 @@
       "acronym": "EER",
       "correctName": "European Energy Retailers - Network of Independent Energy and Solution Providers",
       "distractors": [
-        "European Economics Roundtable",
-        "European Employment Roundtable",
-        "European Engineers Roundtable"
+        "European Employers Roundtable",
+        "European Education Roundtable",
+        "Entreprises Environnement Réseau"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3228,9 +3228,9 @@
       "acronym": "EuHPN",
       "correctName": "Stichting EU-Health Property Network",
       "distractors": [
-        "European Underwriters Hydrology for Producers Network",
-        "European Underwriters of Health Paper Network",
-        "European Utilities for Hauliers Paints Network"
+        "European Universities for Hydrology Pensions Network",
+        "European Universities Health and Poultry Network",
+        "Entreprises Universités des Hôpitaux Patients Nutrition"
       ],
       "hints": {
         "country": "NETHERLANDS",
@@ -3256,9 +3256,9 @@
       "acronym": "APG",
       "correctName": "Austrian Power Grid AG",
       "distractors": [
-        "Association Pharmacists Group",
-        "Association Publishers Group",
-        "Alliance Plastics Group"
+        "Association Plastics Group",
+        "Academy Poultry Group",
+        "Association Pharmacie Groupe"
       ],
       "hints": {
         "country": "AUSTRIA",
@@ -3284,9 +3284,9 @@
       "acronym": "UNIM",
       "correctName": "Union Nationale des Industries de Manutention",
       "distractors": [
-        "Union Notaries and Iron Machinery",
-        "Union Notaries and Institute Maritime",
-        "Union Nurses and Investors Machinery"
+        "Union Nurses and Investors Media",
+        "Union Nutrition des Infirmières Mouvement",
+        "Union Nature of Insurance Mining"
       ],
       "hints": {
         "country": "FRANCE",
@@ -3312,9 +3312,9 @@
       "acronym": "PK ČR",
       "correctName": "Potravinářská komora České republiky",
       "distractors": [
-        "Platform Kilns Roundtable",
-        "Platform Keels Roundtable",
-        "Platform Knowledge Roundtable"
+        "Platform Knowledge Roundtable",
+        "Papier Keramik Rat",
+        "Platform Keels Roundtable"
       ],
       "hints": {
         "country": "CZECH REPUBLIC",
@@ -3341,8 +3341,8 @@
       "correctName": "European Casino Association",
       "distractors": [
         "European Cooperatives Alliance",
-        "European Cooperatives Association",
-        "European Ceramics Alliance"
+        "European Coal Academy",
+        "Entreprises Compost Association"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3368,9 +3368,9 @@
       "acronym": "EMSP",
       "correctName": "European Multiple Sclerosis Platform",
       "distractors": [
-        "European Meat and Syndicates Platform",
-        "European Meat and Steel Platform",
-        "European Mining and Sugar Platform"
+        "European Mining and Savings Platform",
+        "European Meat for Scientists Platform",
+        "Entreprises Médecins pour Santé Partenariat"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3396,9 +3396,9 @@
       "acronym": "BiHU",
       "correctName": "Buergerinitiative fuer Habitat- und Umweltschutz",
       "distractors": [
-        "Board Iron and Hydrology Union",
-        "Board Iron and Health Union",
-        "Bureau Insurance and Hauliers Union"
+        "Bureau Installers for Health Union",
+        "Bureau Infirmières des Hôpitaux Union",
+        "Board Investors of Hauliers Union"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3423,9 +3423,9 @@
       "acronym": "CASD",
       "correctName": "Coaliția pentru Apărarea Statului de Drept",
       "distractors": [
-        "Confederation Aviation and Syndicates Dentists",
-        "Confederation Arbitration and Steel Dairy",
-        "Council Automotive and Sugar Defence"
+        "Confederation Actuaries and Savings Data",
+        "Committee Academies for Scientists Digital",
+        "Conseil Automobile pour Santé Direction"
       ],
       "hints": {
         "country": "ROMANIA",
@@ -3451,9 +3451,9 @@
       "acronym": "I.R.C.E.",
       "correctName": "Institut de Recherche et de Communication sur l'Europe",
       "distractors": [
-        "Institute Road Catering for Europe",
-        "Institute Road Council for Europe",
-        "Institute Recycling Consumers for Europe"
+        "Institute Retailers Cooperatives for Europe",
+        "International Research Construction for Europe",
+        "Institut Rail Compost pour l'Europe"
       ],
       "hints": {
         "country": "FRANCE",
@@ -3479,9 +3479,9 @@
       "acronym": "IGBC",
       "correctName": "Irish Green Building Council",
       "distractors": [
-        "Institute Grain and Brewers Confederation",
-        "Institute Geologists and Bureau Confederation",
-        "Institute Glass for Biogas Council"
+        "Institute Guilds and Brick Coalition",
+        "International Grain for Brewers Committee",
+        "Institut Gaz des Brasseurs Coalition"
       ],
       "hints": {
         "country": "IRELAND",
@@ -3507,9 +3507,9 @@
       "acronym": "ELF",
       "correctName": "Stichting European Lawyers Foundation",
       "distractors": [
-        "European Lighting Forum",
-        "European Lighting Federation",
-        "European Labour Forum"
+        "European Labour Forum",
+        "European Learning Foundation",
+        "Entreprises Logistique Fédération"
       ],
       "hints": {
         "country": "NETHERLANDS",
@@ -3535,9 +3535,9 @@
       "acronym": "VetIre",
       "correctName": "Veterinary Ireland",
       "distractors": [
-        "Vehicle Economics Telecommunications for Initiative Refiners for Europe",
-        "Vehicle Exporters Technology of Industry Retailers for Europe",
-        "Viticulture Education Tourism for Initiative Rail for Europe"
+        "Vétérinaires Épargne et Textiles Infirmières Rail pour l'Europe",
+        "Vereinigung Europäischer Transport und Ingenieure Rente für Europa",
+        "Vétérinaires Environnement et Tourisme Infirmières Retraite pour l'Europe"
       ],
       "hints": {
         "country": "IRELAND",
@@ -3558,42 +3558,14 @@
       "snapshotDate": "2025-06-22"
     },
     {
-      "id": "q-741690418304-13",
-      "tier": 3,
-      "acronym": "BPEX",
-      "correctName": "Bundesverband Paket- und Expresslogistik e. V.",
-      "distractors": [
-        "Board Pharmacists and Economics Xylographers",
-        "Board Publishers and European Xylographers",
-        "Bureau Plastics and Engineers Xylographers"
-      ],
-      "hints": {
-        "country": "GERMANY",
-        "budgetBand": "€10,000 – €24,999",
-        "budgetKind": "range",
-        "financialYear": "2024",
-        "category": "Trade and business associations"
-      },
-      "description": "Der 1982 gegründete Bundesverband Paket- und Expresslogistik (BPEX) vertritt die Interessen der Kurier-, Express- und Paketbranche (KEP) in Deutschland.",
-      "interests": [
-        "Business and industry",
-        "Climate action",
-        "Communication",
-        "Competition"
-      ],
-      "registerId": "741690418304-13",
-      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=741690418304-13",
-      "snapshotDate": "2025-06-22"
-    },
-    {
       "id": "q-317702620849-11",
       "tier": 3,
       "acronym": "FAPPR",
       "correctName": "The Forum of Professional Farmers and Processors from Romania",
       "distractors": [
-        "Federation Aviation Pharmacists for Producers Roundtable",
-        "Federation Arbitration of Producers Plastics Roundtable",
-        "Forum Automotive for Packaging Paints Roundtable"
+        "Federation Actuaries for Patients Pensions Roundtable",
+        "Foundation Academies Poultry and Poultry Roundtable",
+        "Fédération Automobile pour Pharmacie Patients Réseau"
       ],
       "hints": {
         "country": "ROMANIA",
@@ -3619,9 +3591,9 @@
       "acronym": "MT",
       "correctName": "MAIRE0 Group - NextChem",
       "distractors": [
-        "Manufacturers for Telecommunications",
-        "Machinery and Teachers",
-        "Mining for Trade"
+        "Meat and Trade",
+        "Maritime for Training",
+        "Mouvement pour Tourisme"
       ],
       "hints": {
         "country": "ITALY",
@@ -3648,8 +3620,8 @@
       "correctName": "Eurovent Certita Certification",
       "distractors": [
         "European Cooperatives Committee",
-        "European Cooperatives Confederation",
-        "European Ceramics Committee"
+        "European Coal Coalition",
+        "Entreprises Compost Confédération"
       ],
       "hints": {
         "country": "FRANCE",
@@ -3674,9 +3646,9 @@
       "acronym": "OHPF",
       "correctName": "Oxford Health Policy Forum CIC",
       "distractors": [
-        "Organisation Hydrology and Pharmacists Federation",
-        "Organisation Hydrology and Producers Federation",
-        "Organisation Hydrogen and Packaging Federation"
+        "Organisation Health and Patients Foundation",
+        "Observatory Hauliers for Poultry Foundation",
+        "Observatoire Hôpitaux pour Pharmacie Forum"
       ],
       "hints": {
         "country": "UNITED KINGDOM",
@@ -3701,9 +3673,9 @@
       "acronym": "VUT",
       "correctName": "Verband unabhängiger Musikunternehmer*innen e. V.",
       "distractors": [
-        "Vehicle Underwriters Telecommunications",
-        "Vehicle Underwriters Technology",
-        "Viticulture Utilities Tourism"
+        "Vocational Universities Trade",
+        "Vehicle Universities Training",
+        "Vétérinaires Universités Tourisme"
       ],
       "hints": {
         "country": "GERMANY",
@@ -3729,9 +3701,9 @@
       "acronym": "IMC",
       "correctName": "Investment Migration Council",
       "distractors": [
-        "Institute Meat Committee",
-        "Institute Meat Confederation",
-        "Institute Mining Committee"
+        "Institute Mining Committee",
+        "International Meat Coalition",
+        "Institut Médecins Confédération"
       ],
       "hints": {
         "country": "SWITZERLAND",
@@ -3757,9 +3729,9 @@
       "acronym": "PoTSDys",
       "correctName": "PoTS und andere Dysautonomien e.V.",
       "distractors": [
-        "Platform Opticians Telecommunications Steel Diagnostics and Youth Scientists",
-        "Platform Opticians Technology Shipping and Dredging Youth Sawmills",
-        "Platform Operators Tourism Seed Dentists and Youth Syndicates"
+        "Platform Opticians Trade Science and Data Youth Scientists",
+        "Platform Offshore of Training Science Dairy Youth Students",
+        "Platform Offshore Transports Sanitation and Data Youth Sanitation"
       ],
       "hints": {
         "country": "GERMANY",
@@ -3784,9 +3756,9 @@
       "acronym": "EWA",
       "correctName": "European Water Association",
       "distractors": [
-        "European Watchmakers Alliance",
-        "European Watchmakers Association",
-        "European Waste Alliance"
+        "European Wine Academy",
+        "Europäische Werften Allianz",
+        "European Wind Academy"
       ],
       "hints": {
         "country": "GERMANY",
@@ -3812,9 +3784,9 @@
       "acronym": "ARC",
       "correctName": "Airport Regions Council",
       "distractors": [
-        "Association Road Committee",
-        "Association Road Confederation",
-        "Alliance Recycling Committee"
+        "Association Retailers Committee",
+        "Academy Research Coalition",
+        "Association Rail Confédération"
       ],
       "hints": {
         "country": "BELGIUM",
@@ -3840,9 +3812,9 @@
       "acronym": "ODG",
       "correctName": "OILES Deutschland GmbH",
       "distractors": [
-        "Organisation Dispensatories Group",
-        "Organisation Diagnostics Group",
-        "Organisation Dairy Group"
+        "Organisation Digital Group",
+        "Observatory Dairy Group",
+        "Observatoire Dentistes Groupe"
       ],
       "hints": {
         "country": "GERMANY",
@@ -3868,9 +3840,9 @@
       "acronym": "WCCN",
       "correctName": "Warsaw Collaboration Cluster Network",
       "distractors": [
-        "Workers Cooperatives and Catering Network",
-        "Wholesalers Cooperatives and Council Network",
-        "Water Ceramics and Consumers Network"
+        "Workers Cooperatives and Crafts Network",
+        "Wind Construction and Cosmetics Network",
+        "Water Circular of Compost Network"
       ],
       "hints": {
         "country": "POLAND",
@@ -3896,9 +3868,9 @@
       "acronym": "SUT",
       "correctName": "Hyresgästföreningen / The Swedish Union of Tenants",
       "distractors": [
-        "Suppliers Underwriters Telecommunications",
-        "Seed Underwriters Technology",
-        "Surgical Utilities Tourism"
+        "Sanitation Universities Trade",
+        "Students Universities Training",
+        "Syndicat Universités Tourisme"
       ],
       "hints": {
         "country": "SWEDEN",
@@ -3924,9 +3896,9 @@
       "acronym": "NEP",
       "correctName": "Nordic Energy Partners OÜ",
       "distractors": [
-        "Network Economics Platform",
-        "Network Exporters Platform",
-        "Network Education Platform"
+        "Network European Platform",
+        "Nutrition Environnement Plateforme",
+        "Nucléaire Élevage Partenariat"
       ],
       "hints": {
         "country": "ESTONIA",
@@ -3952,9 +3924,9 @@
       "acronym": "ADE",
       "correctName": "The Association for Decentralised Energy",
       "distractors": [
-        "Association Dispensatories for Europe",
-        "Association Diagnostics for Europe",
-        "Alliance Dairy for Europe"
+        "Association Digital for Europe",
+        "Academy Dairy for Europe",
+        "Association Dentistes pour l'Europe"
       ],
       "hints": {
         "country": "UNITED KINGDOM",

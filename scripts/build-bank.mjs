@@ -152,88 +152,205 @@ function sectorCandidates(record, rng) {
 }
 function cap(s) { return s[0].toUpperCase() + s.slice(1); }
 
-const LETTER_WORDS = {
-  A: ['Association', 'Alliance', 'Academy', 'Agriculture', 'Automotive', 'Aerospace', 'Aquaculture', 'Accounting', 'Arbitration', 'Aviation'],
-  B: ['Board', 'Bureau', 'Biogas', 'Beverages', 'Banking', 'Boating', 'Brewers', 'Biotechnology', 'Brick'],
-  C: ['Confederation', 'Council', 'Committee', 'Coalition', 'Chemistry', 'Cement', 'Ceramics', 'Cosmetics', 'Communications', 'Consumers', 'Construction', 'Cooperatives', 'Catering'],
-  D: ['Doctors', 'Dentists', 'Defence', 'Dairy', 'Distribution', 'Dredging', 'Diagnostics', 'Dispensatories'],
-  E: ['European', 'Environment', 'Energy', 'Education', 'Employment', 'Engineers', 'Exporters', 'Economics'],
-  F: ['Federation', 'Forum', 'Foundation', 'Fisheries', 'Forestry', 'Fertilisers', 'Foundries', 'Footwear', 'Film', 'Furniture'],
-  G: ['Group', 'Gas', 'Glass', 'Grain', 'Geologists', 'Galleries', 'Greenhouses'],
-  H: ['Health', 'Hotels', 'Hydrogen', 'Hardware', 'Hauliers', 'Hydrology'],
-  I: ['Institute', 'Initiative', 'Industry', 'Insurance', 'Investors', 'Importers', 'Iron'],
-  J: ['Jewellers', 'Journalists', 'Jurists'],
-  K: ['Knowledge', 'Keels', 'Kilns'],
-  L: ['League', 'Logistics', 'Leather', 'Labour', 'Livestock', 'Lawyers', 'Lighting'],
-  M: ['Manufacturers', 'Machinery', 'Maritime', 'Mining', 'Media', 'Museums', 'Meat'],
-  N: ['Network', 'Nutrition', 'Nurses', 'Nuclear', 'Notaries'],
-  O: ['Organisation', 'Observatory', 'Operators', 'Offshore', 'Opticians'],
-  P: ['Platform', 'Producers', 'Paints', 'Paper', 'Plastics', 'Ports', 'Packaging', 'Poultry', 'Publishers', 'Pharmacists'],
-  Q: ['Quarries'],
-  R: ['Roundtable', 'Rail', 'Research', 'Recycling', 'Retailers', 'Refiners', 'Road'],
-  S: ['Suppliers', 'Steel', 'Seed', 'Shipping', 'Sports', 'Surgical', 'Sugar', 'Sawmills', 'Scientists', 'Syndicates'],
-  T: ['Transport', 'Technology', 'Textiles', 'Tyres', 'Trade', 'Training', 'Tourism', 'Timber', 'Teachers', 'Telecommunications'],
-  U: ['Union', 'Utilities', 'Universities', 'Underwriters'],
-  V: ['Vehicle', 'Veterinary', 'Viticulture', 'Vintners'],
-  W: ['Workers', 'Wholesalers', 'Waste', 'Water', 'Wine', 'Watchmakers'],
-  X: ['Xylographers'],
-  Y: ['Youth'],
-  Z: ['Zoologists', 'Zinc'],
+const NORM_CHAR = (ch) => ch.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\u00df/g, 'ss').toUpperCase();
+
+const EN_ORG = {
+  A: ['Association', 'Alliance', 'Academy'], B: ['Board', 'Bureau'], C: ['Confederation', 'Council', 'Committee', 'Coalition'],
+  E: ['European'], F: ['Federation', 'Forum', 'Foundation'], G: ['Group'], I: ['Institute', 'Initiative', 'International'],
+  L: ['League'], N: ['Network'], O: ['Organisation', 'Observatory'], P: ['Platform'], R: ['Roundtable'], U: ['Union'],
 };
-const ORG_FIRST = new Set(['Association', 'Federation', 'Confederation', 'European', 'Council', 'Committee', 'Organisation', 'Alliance', 'Forum', 'Network', 'Institute', 'Platform', 'Roundtable', 'Group', 'League', 'Board', 'Bureau', 'Union']);
-const JOINERS = ['', ' of ', ' for ', ' and '];
+const FR_ORG = {
+  A: [['Association', 'f'], ['Alliance', 'f']], B: [['Bureau', 'm']],
+  C: [['Confédération', 'f'], ['Conseil', 'm'], ['Comité', 'm'], ['Coalition', 'f']],
+  D: [['Délégation', 'f'], ['Direction', 'f']], E: ['Entreprises', 'Établissements'],
+  F: [['Fédération', 'f'], ['Fondation', 'f'], ['Forum', 'm']], G: [['Groupe', 'm']],
+  I: [['Institut', 'm'], ['Initiative', 'f'], ['Internationale', 'f']], L: [['Ligue', 'f']],
+  M: [['Mouvement', 'm']], O: [['Observatoire', 'm'], ['Organisation', 'f']],
+  P: [['Plateforme', 'f'], ['Partenariat', 'm']], R: [['Réseau', 'm']],
+  S: [['Syndicat', 'm'], ['Société', 'f']], U: [['Union', 'f']],
+};
+const FR_HEAD_GENDER = { m: 'Européen', f: 'Européenne' };
+const DE_ORG = {
+  A: ['Allianz', 'Arbeitsgemeinschaft'], B: ['Bundesverband', 'Büro'], E: ['Europäische'],
+  F: ['Föderation', 'Forum', 'Fonds'], G: ['Gruppe'], I: ['Institut', 'Initiative'], K: ['Kammer'],
+  L: ['Liga'], N: ['Netzwerk'], O: ['Observatorium'], R: ['Rat', 'Ring'], S: ['Stiftung'],
+  U: ['Union'], V: ['Verband', 'Vereinigung'], W: ['Wirtschaftsverband'], Z: ['Zusammenschluss'],
+};
+
+const FAMILIES = {
+  en: [
+    ['Transport', 'Transports', 'Rail', 'Road', 'Aviation', 'Automotive', 'Maritime', 'Shipping', 'Ports', 'Logistics', 'Hauliers', 'Tyres', 'Vehicle', 'Navigation', 'Drivers', 'Tourism'],
+    ['Energy', 'Gas', 'Coal', 'Nuclear', 'Hydrogen', 'Wind', 'Solar', 'Electricity', 'Utilities', 'Offshore', 'Turbines', 'Power', 'Renewables', 'Grids', 'Installers', 'Cables'],
+    ['Waste', 'Recycling', 'Water', 'Environment', 'Nature', 'Compost', 'Sanitation', 'Landfill', 'Biogas', 'Packaging', 'Refuse', 'Cleanliness', 'Circular', 'Hydrology'],
+    ['Agriculture', 'Food', 'Fisheries', 'Forestry', 'Dairy', 'Poultry', 'Livestock', 'Grain', 'Sugar', 'Seed', 'Wine', 'Wheat', 'Beverages', 'Brewers', 'Meat', 'Viticulture', 'Vintners', 'Fruit', 'Farmers'],
+    ['Health', 'Doctors', 'Dentists', 'Nurses', 'Pharmacists', 'Medicines', 'Patients', 'Nutrition', 'Hospitals', 'Surgical', 'Veterinary', 'Clinics', 'Diagnostics', 'Opticians'],
+    ['Industry', 'Steel', 'Cement', 'Ceramics', 'Chemistry', 'Cosmetics', 'Construction', 'Glass', 'Paper', 'Textiles', 'Plastics', 'Leather', 'Machinery', 'Manufacturers', 'Mining', 'Foundries', 'Footwear', 'Furniture', 'Brick', 'Kilns', 'Keels', 'Quarries', 'Zinc', 'Watchmakers'],
+    ['Banking', 'Insurance', 'Investors', 'Pensions', 'Accounting', 'Actuaries', 'Finance', 'Credit', 'Savings', 'Retailers', 'Economics', 'Exporters', 'Importers', 'Underwriters', 'Brokers'],
+    ['Telecommunications', 'Technology', 'Digital', 'Data', 'Electronics', 'Software', 'Media', 'Publishers', 'Innovation', 'Inventors', 'Engineers', 'Broadband'],
+    ['Education', 'Teachers', 'Training', 'Universities', 'Students', 'Schools', 'Science', 'Scientists', 'Research', 'Knowledge', 'Learning', 'Youth', 'Academies'],
+    ['Trade', 'Workers', 'Employment', 'Labour', 'Vocational', 'Crafts', 'Guilds', 'Cooperatives', 'Employers', 'Jewellers', 'Journalists', 'Jurists', 'Justice', 'Zoologists'],
+  ],
+  fr: [
+    ['Transports', 'Routes', 'Rail', 'Aviation', 'Automobile', 'Maritime', 'Navigation', 'Ports', 'Logistique', 'Pneumatiques', 'Véhicules', 'Conducteurs', 'Routiers', 'Tourisme'],
+    ['Énergie', 'Gaz', 'Charbon', 'Nucléaire', 'Éolien', 'Solaire', 'Électricité', 'Hydrogène', 'Renouvelables', 'Turbines', 'Câbles', 'Offshore'],
+    ['Environnement', 'Déchets', 'Recyclage', 'Eau', 'Nature', 'Propreté', 'Assainissement', 'Compost', 'Écologie', 'Dépollution', 'Hydrologie'],
+    ['Agriculture', 'Alimentation', 'Céréales', 'Viande', 'Lait', 'Pêche', 'Vin', 'Semences', 'Élevage', 'Boissons', 'Fruits', 'Viticulture', 'Brasseurs', 'Boulangers'],
+    ['Santé', 'Médecins', 'Médecine', 'Dentistes', 'Pharmacie', 'Patients', 'Nutrition', 'Hôpitaux', 'Soins', 'Infirmières', 'Vétérinaires', 'Opticiens'],
+    ['Industrie', 'Sidérurgie', 'Chimie', 'Ciment', 'Verre', 'Papier', 'Textiles', 'Plastiques', 'Caoutchouc', 'Métallurgie', 'Machines', 'Cuir', 'Zinc', 'Carrières', 'Chantiers'],
+    ['Assurance', 'Banque', 'Banques', 'Épargne', 'Finance', 'Crédit', 'Investisseurs', 'Retraite', 'Comptabilité', 'Économie', 'Courtiers'],
+    ['Numérique', 'Télécommunications', 'Données', 'Électronique', 'Informatique', 'Logiciels', 'Médias', 'Innovation', 'Ingénieurs'],
+    ['Éducation', 'Enseignants', 'Formation', 'Universités', 'Étudiants', 'Sciences', 'Chercheurs', 'Jeunesse', 'Savoir'],
+    ['Travail', 'Travailleurs', 'Emploi', 'Coopératives', 'Artisans', 'Bijoutiers', 'Journalistes', 'Juristes', 'Justice', 'Zoologues'],
+  ],
+  de: [
+    ['Verkehr', 'Transport', 'Bahn', 'Schifffahrt', 'Luftfahrt', 'Häfen', 'Logistik', 'Reifen', 'Automobil', 'Straßen', 'Speditionen', 'Fahrzeuge', 'Tourismus'],
+    ['Energie', 'Gas', 'Kohle', 'Windkraft', 'Wasserstoff', 'Solar', 'Strom', 'Elektrizität', 'Kernkraft', 'Wärme', 'Netze', 'Kabel'],
+    ['Umwelt', 'Abfall', 'Recycling', 'Wasser', 'Natur', 'Kompost', 'Klima', 'Gewässer', 'Sauberkeit', 'Kreisläufe'],
+    ['Landwirtschaft', 'Ernährung', 'Getreide', 'Fleisch', 'Milch', 'Fischerei', 'Wein', 'Saatgut', 'Zucker', 'Brauereien', 'Obst', 'Winzer', 'Weizen'],
+    ['Gesundheit', 'Medizin', 'Ärzte', 'Zahnärzte', 'Pharmazie', 'Pflege', 'Krankenhäuser', 'Apotheker', 'Patienten', 'Kliniken', 'Veterinäre'],
+    ['Industrie', 'Stahl', 'Zement', 'Glas', 'Papier', 'Textilien', 'Kunststoffe', 'Kautschuk', 'Metall', 'Maschinen', 'Chemie', 'Bergbau', 'Zink', 'Keramik', 'Werften'],
+    ['Banken', 'Versicherungen', 'Finanzen', 'Geld', 'Rente', 'Investoren', 'Aktien', 'Buchführung', 'Kredit', 'Handel'],
+    ['Technologie', 'Daten', 'Elektronik', 'Software', 'Medien', 'Innovation', 'Erfinder', 'Ingenieure', 'Digitalisierung'],
+    ['Bildung', 'Lehrer', 'Ausbildung', 'Universitäten', 'Schüler', 'Wissenschaft', 'Forscher', 'Jugend', 'Wissen'],
+    ['Arbeit', 'Arbeitnehmer', 'Beschäftigung', 'Genossenschaften', 'Gewerkschaften', 'Handwerker', 'Juweliere', 'Journalisten', 'Juristen', 'Justiz', 'Zoologen'],
+  ],
+};
+const JOINERS = {
+  en: [['and', 0.6], ['of', 0.2], ['for', 0.2]],
+  de: [['und', 0.55], ['für', 0.45]],
+};
+const LANG_WEIGHTS = [['en', 0.38], ['fr', 0.31], ['de', 0.31]];
 
 function acronymLetters(acronym) {
   return acronym.replace(/[^A-Za-z]/g, '').toUpperCase().split('');
 }
 
+function wordsForLetter(list, letter) {
+  return list.filter((w) => NORM_CHAR(w[0]) === letter);
+}
+
+function orgWordsFor(lang, letter) {
+  if (lang === 'en') return EN_ORG[letter] ?? [];
+  if (lang === 'fr') return (FR_ORG[letter] ?? []).map((w) => (Array.isArray(w) ? w[0] : w));
+  return DE_ORG[letter] ?? [];
+}
+
+function pickJoiner(lang, rng, nextWord) {
+  if (lang === 'fr') {
+    const plural = /(s|x)$/i.test(nextWord ?? '');
+    if (plural) return rng() < 0.7 ? 'des' : 'et';
+    return rng() < 0.55 ? 'pour' : 'et';
+  }
+  const r = rng();
+  let acc = 0;
+  for (const [j, w] of JOINERS[lang]) {
+    acc += w;
+    if (r <= acc) return j;
+  }
+  return JOINERS[lang][0][0];
+}
+
 function letterMatchedFake(acronym, rng) {
   const letters = acronymLetters(acronym);
   if (letters.length < 2 || letters.length > 7) return null;
-  for (const l of letters) if (!LETTER_WORDS[l] || !LETTER_WORDS[l].length) return null;
+  const langRoll = rng();
+  let lang = 'de';
+  let acc = 0;
+  for (const [l, w] of LANG_WEIGHTS) {
+    acc += w;
+    if (langRoll <= acc) {
+      lang = l;
+      break;
+    }
+  }
+  const families = FAMILIES[lang];
+  const family = families[Math.floor(rng() * families.length)];
+  const odd = rng() < 0.15 && families.length > 1;
+  const family2 = odd ? families.filter((f) => f !== family)[Math.floor(rng() * (families.length - 1))] : null;
+  const global = families.flat();
   const short = letters.length === 2;
+
   for (let tries = 0; tries < 60; tries++) {
     const words = [];
+    let headGender = null;
     for (let i = 0; i < letters.length; i++) {
-      let pool = LETTER_WORDS[letters[i]];
-      if (i === 0 && !short) {
-        const orgPool = pool.filter((w) => ORG_FIRST.has(w));
-        if (orgPool.length) pool = orgPool;
-      }
-      if (i === letters.length - 1 && !short) {
-        const suffixPool = pool.filter((w) => ORG_FIRST.has(w));
-        if (suffixPool.length) pool = suffixPool;
-        const noEurope = pool.filter((w) => w !== 'European');
-        if (noEurope.length) pool = noEurope;
+      const letter = letters[i];
+      let pool;
+      if (i === 0) {
+        pool = orgWordsFor(lang, letter);
+        if (!pool.length && !short) pool = [];
+        if (!pool.length) pool = odd && rng() < 0.5 ? wordsForLetter(family2 ?? family, letter) : wordsForLetter(family, letter);
+        if (!pool.length) pool = wordsForLetter(global, letter);
+      } else if (i === letters.length - 1 && !short) {
+        pool = orgWordsFor(lang, letter);
+        if (!pool.length) pool = wordsForLetter(family, letter);
+        if (!pool.length) pool = wordsForLetter(global, letter);
+      } else {
+        const euUsed = (cands) => cands.filter((w) => !words.includes(w));
+        if (lang === 'en' && letter === 'E' && i > 0) {
+          pool = euUsed(['European']);
+          if (!pool.length) pool = wordsForLetter(family, 'E');
+          if (!pool.length) pool = wordsForLetter(global, 'E');
+        } else if (lang === 'fr' && letter === 'E' && i > 0 && headGender) {
+          pool = euUsed([FR_HEAD_GENDER[headGender]]);
+          if (!pool.length) pool = wordsForLetter(family, 'E');
+          if (!pool.length) pool = wordsForLetter(global, 'E');
+        } else if (lang === 'de' && letter === 'E' && i > 0) {
+          pool = short ? ['Europa'] : euUsed(['Europäische', 'Europäischer']);
+          if (!pool.length) pool = wordsForLetter(family, 'E');
+          if (!pool.length) pool = wordsForLetter(global, 'E');
+        } else {
+          pool = wordsForLetter(family, letter);
+          if (!pool.length && family2) pool = wordsForLetter(family2, letter);
+          if (!pool.length) pool = wordsForLetter(global, letter);
+          if (!pool.length) pool = orgWordsFor(lang, letter);
+        }
       }
       const fresh = pool.filter((w) => !words.includes(w));
       const use = fresh.length ? fresh : pool;
-      words.push(use[Math.floor(rng() * use.length)]);
+      if (!use.length) break;
+      const word = use[Math.floor(rng() * use.length)];
+      if (i === 0 && lang === 'fr') {
+        const entry = (FR_ORG[letter] ?? []).find((e) => Array.isArray(e) && e[0] === word);
+        if (entry) headGender = entry[1];
+      }
+      words.push(word);
     }
+    if (words.length !== letters.length) continue;
+    if (new Set(words).size !== words.length && letters.some((l) => wordsForLetter(family, l).length > 1)) continue;
+    if (words[0] === words[words.length - 1]) continue;
+
+    let name;
     if (short) {
-      const joiner = rng() < 0.6 ? ' and ' : ' for ';
-      return `${words[0]}${joiner}${words[1]}`;
+      const j = lang === 'en' ? (rng() < 0.6 ? 'and' : 'for') : pickJoiner(lang, rng, words[1]);
+      name = `${words[0]} ${j} ${words[1]}`;
+    } else {
+      const tailIsEurope = letters[letters.length - 1] === 'E' && (lang !== 'en' || words[words.length - 1] === 'European');
+      const core = tailIsEurope ? words.slice(0, -1) : words;
+      let joinerAt = 0;
+      if (core.length > 3) joinerAt = 2 + Math.floor(rng() * (core.length - 3));
+      const joiner = pickJoiner(lang, rng, core[Math.min(joinerAt, core.length - 1)] ?? core[core.length - 1]);
+      name = core[0];
+      for (let i = 1; i < core.length; i++) {
+        name += ' ' + (i === joinerAt ? joiner + ' ' + core[i] : core[i]);
+      }
+      if (tailIsEurope) {
+        name += lang === 'fr' ? " pour l'Europe" : lang === 'de' ? ' für Europa' : ' for Europe';
+      }
     }
-    const tail = words[words.length - 1];
-    const tailSpecial = tail === words[0] || tail === 'European';
-    const core = tailSpecial ? words.slice(0, words.length - 1) : words;
-    let joinerAt = 0;
-    if (core.length > 3) joinerAt = 2 + Math.floor(rng() * (core.length - 3));
-    const joiner = (r => (r < 0.6 ? 'and' : r < 0.8 ? 'of' : 'for'))(rng());
-    let name = core[0];
-    for (let i = 1; i < core.length; i++) {
-      name += ' ' + (i === joinerAt ? joiner + ' ' + core[i] : core[i]);
-    }
-    if (tailSpecial) name += ' for ' + (tail === 'European' ? 'Europe' : tail);
-    return name.replace(/\s+/g, ' ').trim();
+    return { name: name.replace(/\s+/g, ' ').trim(), lang };
   }
   return null;
 }
 
 function makeDistractor(record, realIndex, usedNames, attempt) {
   const rng = rngFor(record.registerId, 'distractor', attempt);
-  let fake = letterMatchedFake(record.acronym, rng);
-  if (fake) return checkFake(fake, record, realIndex, usedNames);
+  for (let k = 0; k < 6; k++) {
+    const m = letterMatchedFake(record.acronym, rng);
+    if (!m) continue;
+    const r = checkFake(m.name, record, realIndex, usedNames);
+    return { ...r, matched: true };
+  }
   const useFr = rng() < 0.25;
   const suffix = ORG_SUFFIXES[Math.floor(rng() * ORG_SUFFIXES.length)];
   let sector;
@@ -248,9 +365,9 @@ function makeDistractor(record, realIndex, usedNames, attempt) {
     const enTpls = TEMPLATES.filter((t) => !/Conseil|Comité|Confédération/.test(t.toString()));
     tpl = enTpls[Math.floor(rng() * enTpls.length)];
   }
-  fake = tpl(sector, suffix, rng);
+  let fake = tpl(sector, suffix, rng);
   fake = fake.replace(/\s+/g, ' ').replace(/ $/, '');
-  return checkFake(fake, record, realIndex, usedNames);
+  return { ...checkFake(fake, record, realIndex, usedNames), matched: false };
 }
 
 function contentDiff(a, b) {
@@ -397,7 +514,7 @@ function main() {
       while (distractors.length < 3 && attempts < 200) {
         const d = makeDistractor(rec, realIndex, used, attempts);
         attempts++;
-        if (d.problems.length === 0) {
+        if (d.problems.length === 0 && d.matched) {
           distractors.push(d.fake);
           used.push(d.fake);
         }

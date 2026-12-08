@@ -32,10 +32,12 @@ function hasRaw() {
 
 test('every distractor expands to the same initials as the acronym', () => {
   const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/question-bank.json'), 'utf8'));
-  const CONN = new Set(['of', 'and', 'for', 'the', 'de', 'des', 'du', 'la', 'le', 'les']);
+  const CONN = new Set(['of', 'and', 'for', 'the', 'de', 'des', 'du', 'la', 'le', 'les', 'et', 'und', 'pour', 'für']
+    .map((w) => w.normalize('NFD').replace(/[\u0300-\u036f]/g, '')));
   const initials = (s) =>
-    s.replace(/[^A-Za-z ]/g, ' ').split(/\s+/).filter(Boolean)
-      .filter((w) => !CONN.has(w.toLowerCase()))
+    s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\u00df/g, 'ss')
+      .replace(/[^A-Za-z ]/g, ' ').split(/\s+/).filter(Boolean)
+      .filter((w) => w.length > 1 && !CONN.has(w.toLowerCase()))
       .map((w) => w[0].toUpperCase()).join('');
   for (const q of bank.questions) {
     const letters = q.acronym.replace(/[^A-Za-z]/g, '').toUpperCase();
