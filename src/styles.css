@@ -216,3 +216,6 @@ code { background: #eceae4; padding: 1px 6px; border-radius: 4px; }
 @media (prefers-reduced-motion: reduce) {
   .deadline-bar { transition: none; }
 }
+
+.show-hints { margin: 0 auto 6px; display: block; color: var(--muted); }
+.show-hints:hover { color: var(--eu-blue); }

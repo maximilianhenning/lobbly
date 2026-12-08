@@ -57,7 +57,15 @@ test('UI smoke: start → answer → reveal → three wrongs → end screen', as
     doc.getElementById('start').click();
     await waitFor(doc, '.acronym');
     assert.equal(doc.querySelectorAll('.option').length, 4, 'four options');
-    assert.ok(doc.querySelector('.hints').textContent.length > 5, 'hints table renders');
+    assert.ok(!doc.querySelector('.hints'), 'hints hidden before the first guess');
+    assert.ok(doc.getElementById('toggle-hints'), 'show-hints button present');
+
+    doc.getElementById('toggle-hints').click();
+    await sleep(200);
+    assert.ok(doc.querySelector('.hints'), 'hints visible after clicking show-hints');
+    doc.getElementById('toggle-hints')?.click();
+    await sleep(200);
+    assert.ok(!doc.querySelector('.hints'), 'hints hidden again after toggling off');
 
     for (let wrongCount = 1; wrongCount <= 3; wrongCount++) {
       if (wrongCount > 1) {
@@ -76,6 +84,7 @@ test('UI smoke: start → answer → reveal → three wrongs → end screen', as
       wrongEl.closest('.option').click();
       const reveal = await waitFor(doc, '.reveal');
       assert.ok(reveal, 'reveal panel shows after answering');
+      assert.ok(doc.querySelector('.hints'), 'hints visible on the reveal panel without toggling');
       const verdict = doc.querySelector('.reveal-verdict').textContent;
       assert.ok(verdict.length > 3, 'verdict text present');
       const link = doc.querySelector('.register-link');

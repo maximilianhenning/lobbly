@@ -2,7 +2,7 @@ import './styles.css';
 import { t, fmtDate, LANGS, type Lang } from './i18n';
 import {
   questionBank, startRun, answer, tierBreakdown, LIVES, DEADLINE_SECONDS,
-  type RunState, type Tier,
+  type RunState, type Tier, type Question,
 } from './game';
 import { loadStats, recordRun, saveStats } from './storage';
 
@@ -13,6 +13,7 @@ let mode: 'classic' | 'deadline' = 'classic';
 let state: RunState | null = null;
 let revealResult: { correct: boolean; gained: number; chosenIndex: number | null } | null = null;
 let stats = loadStats();
+let hintsShown = false;
 let deadlineTimer: number | null = null;
 let deadlineRemaining = DEADLINE_SECONDS;
 let runRecorded = false;
@@ -98,11 +99,7 @@ function questionScreen(): string {
     <div class="acronym-block">
       <p class="tier-label">${tier}</p>
       <p class="acronym">${esc(q.acronym)}</p>
-      <table class="hints">
-        <tr><th>${t(lang, 'card.budget')}</th><td>${esc(q.hints.budgetBand ?? '—')}${q.hints.financialYear ? ` <span class="muted">(${t(lang, 'card.year')} ${esc(q.hints.financialYear)})</span>` : ''}</td></tr>
-        <tr><th>${t(lang, 'card.country')}</th><td>${esc(q.hints.country ?? '—')}</td></tr>
-        <tr><th>${t(lang, 'card.category')}</th><td>${esc(q.hints.category ?? '—')}</td></tr>
-      </table>
+      ${hintsBlock(q)}
     </div>
     ${showReveal ? revealPanel() : `
       <p class="options-label" id="options-label">${t(lang, 'card.options')} <span class="muted key-hint">${t(lang, 'card.keyHint')}</span></p>
@@ -112,6 +109,21 @@ function questionScreen(): string {
       ${state.mode === 'deadline' ? `<div class="deadline"><div class="deadline-bar" style="width:${(deadlineRemaining / DEADLINE_SECONDS) * 100}%"></div><span>${deadlineRemaining}${t(lang, 'card.deadlineLeft')}</span></div>` : ''}
     `}
   </section>`;
+}
+
+function hintsBlock(q: Question): string {
+  const rows = `
+        <tr><th>${t(lang, 'card.budget')}</th><td>${esc(q.hints.budgetBand ?? '—')}${q.hints.financialYear ? ` <span class="muted">(${t(lang, 'card.year')} ${esc(q.hints.financialYear)})</span>` : ''}</td></tr>
+        <tr><th>${t(lang, 'card.country')}</th><td>${esc(q.hints.country ?? '—')}</td></tr>
+        <tr><th>${t(lang, 'card.category')}</th><td>${esc(q.hints.category ?? '—')}</td></tr>`;
+  if (revealResult !== null) {
+    return `<table class="hints" aria-label="${t(lang, 'card.hint')}">${rows}</table>`;
+  }
+  const table = `<table class="hints" aria-label="${t(lang, 'card.hint')}">${rows}</table>`;
+  if (hintsShown) {
+    return `${table}<button class="btn ghost show-hints" id="toggle-hints" aria-expanded="true">${t(lang, 'card.hideHints')}</button>`;
+  }
+  return `<button class="btn ghost show-hints" id="toggle-hints" aria-expanded="false">${t(lang, 'card.showHints')}</button>`;
 }
 
 function revealPanel(): string {
@@ -225,6 +237,7 @@ function startNewRun() {
   const seed = Math.floor(Math.random() * 2 ** 31);
   state = startRun(seed, mode, questionBank.questions);
   revealResult = null;
+  hintsShown = false;
   runRecorded = false;
   if (state.order.length === 0) {
     state = null;
@@ -261,6 +274,10 @@ function startDeadlineIfNeeded() {
 function wireQuestion() {
   const buttons = document.querySelectorAll<HTMLButtonElement>('.option');
   buttons.forEach((b) => b.addEventListener('click', () => submitAnswer(Number(b.dataset.index))));
+  document.getElementById('toggle-hints')?.addEventListener('click', () => {
+    hintsShown = !hintsShown;
+    render();
+  });
 }
 
 function submitAnswer(index: number) {
@@ -275,6 +292,7 @@ function submitAnswer(index: number) {
 function wireReveal() {
   document.getElementById('next')?.addEventListener('click', () => {
     revealResult = null;
+    hintsShown = false;
     render();
     if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
       startDeadlineIfNeeded();
@@ -303,6 +321,7 @@ document.addEventListener('keydown', (e) => {
   if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
     const n = Number(e.key);
     if (n >= 1 && n <= 4) submitAnswer(n - 1);
+    else if (e.key === 'h' || e.key === 'H') document.getElementById('toggle-hints')?.click();
     return;
   }
   if (state && revealResult !== null && (e.key === 'Enter' || e.key === ' ')) {
