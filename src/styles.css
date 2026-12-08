@@ -217,5 +217,16 @@ code { background: #eceae4; padding: 1px 6px; border-radius: 4px; }
   .deadline-bar { transition: none; }
 }
 
-.show-hints { margin: 0 auto 6px; display: block; color: var(--muted); }
-.show-hints:hover { color: var(--eu-blue); }
+.hint-reveal {
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  color: var(--muted);
+  background: #eceae4;
+  border: 1px dashed #c9c6bd;
+  border-radius: 4px;
+  padding: 2px 14px;
+  cursor: pointer;
+  letter-spacing: 2px;
+}
+.hint-reveal:hover { color: var(--eu-blue); border-color: var(--eu-blue); background: #f4f7ff; }
+.hint-penalty { margin: 2px auto 6px; text-align: center; }

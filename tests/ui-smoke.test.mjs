@@ -57,38 +57,53 @@ test('UI smoke: start → answer → reveal → three wrongs → end screen', as
     doc.getElementById('start').click();
     await waitFor(doc, '.acronym');
     assert.equal(doc.querySelectorAll('.option').length, 4, 'four options');
-    assert.ok(!doc.querySelector('.hints'), 'hints hidden before the first guess');
-    assert.ok(doc.getElementById('toggle-hints'), 'show-hints button present');
+    assert.equal(doc.querySelectorAll('.hints tr').length, 3, 'hint rows always laid out');
+    assert.equal(doc.querySelectorAll('.hint-reveal').length, 3, 'all three hint values masked');
 
-    doc.getElementById('toggle-hints').click();
+    doc.querySelector('.hint-reveal[data-hint="budget"]').click();
     await sleep(200);
-    assert.ok(doc.querySelector('.hints'), 'hints visible after clicking show-hints');
-    doc.getElementById('toggle-hints')?.click();
-    await sleep(200);
-    assert.ok(!doc.querySelector('.hints'), 'hints hidden again after toggling off');
+    assert.equal(doc.querySelectorAll('.hint-reveal').length, 2, 'other hints still masked after revealing one');
+    assert.ok(doc.querySelector('.hints tr td').textContent.includes('€'), 'revealed budget value visible');
+    const scoreAfterHint = Number(doc.querySelector('.score').textContent);
+    assert.ok(scoreAfterHint === 0, 'hint penalty floors the score at zero on a fresh run');
 
-    for (let wrongCount = 1; wrongCount <= 3; wrongCount++) {
-      if (wrongCount > 1) {
-        const next = await waitFor(doc, '#next');
-        assert.ok(next, 'reveal offers a next button');
-        next.click();
-        await waitFor(doc, '.acronym');
-      }
+    const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/question-bank.json'), 'utf8'));
+    const ask = async (pickCorrect) => {
       const acronym = doc.querySelector('.acronym').textContent.trim();
-      const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/question-bank.json'), 'utf8'));
       const q = bank.questions.find((x) => x.acronym === acronym);
       assert.ok(q, `acronym "${acronym}" comes from the bank`);
       const optionEls = [...doc.querySelectorAll('.option .org-name')];
-      const wrongEl = optionEls.find((el) => el.textContent !== q.correctName);
-      assert.ok(wrongEl, 'a wrong option exists');
-      wrongEl.closest('.option').click();
+      const el = pickCorrect
+        ? optionEls.find((e) => e.textContent === q.correctName)
+        : optionEls.find((e) => e.textContent !== q.correctName);
+      assert.ok(el, 'target option exists');
+      el.closest('.option').click();
       const reveal = await waitFor(doc, '.reveal');
       assert.ok(reveal, 'reveal panel shows after answering');
-      assert.ok(doc.querySelector('.hints'), 'hints visible on the reveal panel without toggling');
+      assert.equal(doc.querySelectorAll('.hint-reveal').length, 0, 'all hint values shown after answering');
       const verdict = doc.querySelector('.reveal-verdict').textContent;
       assert.ok(verdict.length > 3, 'verdict text present');
       const link = doc.querySelector('.register-link');
       assert.ok(link && link.href.startsWith('https://transparency-register.europa.eu/'), 'register link present');
+      return q;
+    };
+
+    await ask(true);
+    assert.equal(Number(doc.querySelector('.score').textContent), 100, 'correct answer scores 100');
+
+    let wrongCount = 0;
+    while (wrongCount < 3) {
+      const next = await waitFor(doc, '#next');
+      assert.ok(next, 'reveal offers a next button');
+      next.click();
+      await waitFor(doc, '.acronym');
+      if (wrongCount === 0) {
+        doc.querySelector('.hint-reveal[data-hint="country"]').click();
+        await sleep(200);
+        assert.equal(Number(doc.querySelector('.score').textContent), 75, 'revealing a hint costs 25 points');
+      }
+      await ask(false);
+      wrongCount++;
       assert.equal(doc.querySelectorAll('.star-off').length, wrongCount, `star ${wrongCount} dimmed`);
     }
 
@@ -96,6 +111,7 @@ test('UI smoke: start → answer → reveal → three wrongs → end screen', as
     next.click();
     const end = await waitFor(doc, '.card.end');
     assert.ok(end, 'end screen renders after the third wrong answer');
+    assert.equal(Number(doc.querySelector('.end-grid dd').textContent), 75, 'final score reflects the hint penalty');
     assert.ok(doc.querySelector('.card.end code'), 'run seed shown on end screen');
     assert.equal(doc.querySelectorAll('.homework li').length, 3, 'all three misses listed as homework');
     assert.ok([...doc.querySelectorAll('.homework a')].every((a) => a.href.startsWith('https://transparency-register.europa.eu/')), 'homework links point at the register');

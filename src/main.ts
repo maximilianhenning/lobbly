@@ -1,7 +1,7 @@
 import './styles.css';
 import { t, fmtDate, LANGS, type Lang } from './i18n';
 import {
-  questionBank, startRun, answer, tierBreakdown, LIVES, DEADLINE_SECONDS,
+  questionBank, startRun, answer, tierBreakdown, LIVES, DEADLINE_SECONDS, HINT_COST,
   type RunState, type Tier, type Question,
 } from './game';
 import { loadStats, recordRun, saveStats } from './storage';
@@ -13,7 +13,7 @@ let mode: 'classic' | 'deadline' = 'classic';
 let state: RunState | null = null;
 let revealResult: { correct: boolean; gained: number; chosenIndex: number | null } | null = null;
 let stats = loadStats();
-let hintsShown = false;
+let revealedHints = new Set<string>();
 let deadlineTimer: number | null = null;
 let deadlineRemaining = DEADLINE_SECONDS;
 let runRecorded = false;
@@ -112,18 +112,20 @@ function questionScreen(): string {
 }
 
 function hintsBlock(q: Question): string {
-  const rows = `
-        <tr><th>${t(lang, 'card.budget')}</th><td>${esc(q.hints.budgetBand ?? '—')}${q.hints.financialYear ? ` <span class="muted">(${t(lang, 'card.year')} ${esc(q.hints.financialYear)})</span>` : ''}</td></tr>
-        <tr><th>${t(lang, 'card.country')}</th><td>${esc(q.hints.country ?? '—')}</td></tr>
-        <tr><th>${t(lang, 'card.category')}</th><td>${esc(q.hints.category ?? '—')}</td></tr>`;
-  if (revealResult !== null) {
-    return `<table class="hints" aria-label="${t(lang, 'card.hint')}">${rows}</table>`;
-  }
-  const table = `<table class="hints" aria-label="${t(lang, 'card.hint')}">${rows}</table>`;
-  if (hintsShown) {
-    return `${table}<button class="btn ghost show-hints" id="toggle-hints" aria-expanded="true">${t(lang, 'card.hideHints')}</button>`;
-  }
-  return `<button class="btn ghost show-hints" id="toggle-hints" aria-expanded="false">${t(lang, 'card.showHints')}</button>`;
+  const cell = (key: string, value: string | null, extra = '') => {
+    if (revealResult !== null || revealedHints.has(key)) {
+      return `<td>${esc(value ?? '—')}${extra}</td>`;
+    }
+    const label = { budget: 'card.budget', country: 'card.country', category: 'card.category' }[key] ?? key;
+    return `<td><button class="hint-reveal" data-hint="${key}" aria-label="${t(lang, 'card.revealHint')} — ${t(lang, label)} (−${HINT_COST})">•••••</button></td>`;
+  };
+  return `
+      <table class="hints" aria-label="${t(lang, 'card.hint')}">
+        <tr><th>${t(lang, 'card.budget')}</th>${cell('budget', q.hints.budgetBand, q.hints.financialYear ? ` <span class="muted">(${t(lang, 'card.year')} ${esc(q.hints.financialYear)})</span>` : '')}</tr>
+        <tr><th>${t(lang, 'card.country')}</th>${cell('country', q.hints.country)}</tr>
+        <tr><th>${t(lang, 'card.category')}</th>${cell('category', q.hints.category)}</tr>
+      </table>
+      <p class="muted small hint-penalty">${t(lang, 'card.hintPenalty', { n: HINT_COST })}</p>`;
 }
 
 function revealPanel(): string {
@@ -237,7 +239,7 @@ function startNewRun() {
   const seed = Math.floor(Math.random() * 2 ** 31);
   state = startRun(seed, mode, questionBank.questions);
   revealResult = null;
-  hintsShown = false;
+  revealedHints = new Set();
   runRecorded = false;
   if (state.order.length === 0) {
     state = null;
@@ -274,10 +276,16 @@ function startDeadlineIfNeeded() {
 function wireQuestion() {
   const buttons = document.querySelectorAll<HTMLButtonElement>('.option');
   buttons.forEach((b) => b.addEventListener('click', () => submitAnswer(Number(b.dataset.index))));
-  document.getElementById('toggle-hints')?.addEventListener('click', () => {
-    hintsShown = !hintsShown;
-    render();
-  });
+  document.querySelectorAll<HTMLButtonElement>('.hint-reveal').forEach((b) =>
+    b.addEventListener('click', () => revealHint(b.dataset.hint ?? ''))
+  );
+}
+
+function revealHint(key: string) {
+  if (!state || revealResult !== null || revealedHints.has(key) || !['budget', 'country', 'category'].includes(key)) return;
+  revealedHints.add(key);
+  state = { ...state, score: Math.max(0, state.score - HINT_COST) };
+  render();
 }
 
 function submitAnswer(index: number) {
@@ -292,7 +300,7 @@ function submitAnswer(index: number) {
 function wireReveal() {
   document.getElementById('next')?.addEventListener('click', () => {
     revealResult = null;
-    hintsShown = false;
+    revealedHints = new Set();
     render();
     if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
       startDeadlineIfNeeded();
@@ -321,7 +329,7 @@ document.addEventListener('keydown', (e) => {
   if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
     const n = Number(e.key);
     if (n >= 1 && n <= 4) submitAnswer(n - 1);
-    else if (e.key === 'h' || e.key === 'H') document.getElementById('toggle-hints')?.click();
+    else if (n >= 5 && n <= 7) revealHint(['budget', 'country', 'category'][n - 5]);
     return;
   }
   if (state && revealResult !== null && (e.key === 'Enter' || e.key === ' ')) {
